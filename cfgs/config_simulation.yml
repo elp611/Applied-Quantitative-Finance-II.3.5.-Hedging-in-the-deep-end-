@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------------------
+# We configure the market simulation settings for the JIVR model
+# ---------------------------------------------------------------------------
+simulation:
+    data_version: "wrds" # This is the default: most pipelines choose the version themselves
+    # Basically we are choosing which estimated JIVR model to simulate from:
+    #   "original" -> parameters / series shipped with Francois et al. (2025), sample 1996-2020
+    #   "wrds"     -> our re-estimation on WRDS OptionMetrics data, sample 1996-2025
+    #   "wrds_2020"    -> same re-estimation with the sample cut at 2020 (the reference study's sample), used for the 2021-2023 backtest
+    #   "wrds_2022"    -> same re-estimation with the sample cut at 2022 and used for the 2023-2025 backtest
+    #   "wrds_sp"      -> re-estimation on surface factors fitted with a 10 times stronger prior, sample 1996-2025
+    #   "wrds_sp_2022" -> stronger prior re-estimation with the sample cut at 2022 and used for the 2023-2025 backtest
+    #   "smi_jivr"      -> our estimation on SMI data, sample 2010-09 to 2026-08
+    #   "smi_jivr_2022" -> SMI estimation with the sample cut at 2022 and used for the 2023-2026 SMI backtest
+
+    number_simulations: 50000
+    # Which is the number of paths kept after cleaning, the paper uses 500,000 (400,000 for training).
+    # Machine and time constraints make us use 50,000 instead (35,000 for training); the report discusses
+    # this as a limitation, since part of the seed variability may come from the smaller training sample.
+    number_days: 63
+    # Which is simply the hedging horizon in trading days
+    sigma_convention: "corrected"
+    # This is for what we think is a mistake in the original simulation code (it divides the long-run
+    # variance by 252 again, which biases it downwards by a factor 252)
+    # Long run variance of beta_2..beta_5 in the simulation:
+    #   "corrected" -> sigma^2 (annualized, consistent with how h is estimated: filtering the published
+    #                  series with sigma^2 reproduces the published h series exactly)
+    #   "original"  -> sigma^2 / 252 (as we see it in the original simulation code)
+    vol_lower_bound: 0.01
+    # Which is the minimum lower threshold applied to the volatility surface
+    size_step: 1/252
+    # Which represents the rebalancing frequency (daily, 252 business days per year)
+    r: 0.026623194
+    # Which is the annualized continuously compounded risk-free rate
+    q: 0.01772245
+    # Which is the annualized dividend yield of the underlying
+    # We note that r and q are constant in the simulation; the historical backtest uses the observed daily rates instead
+    seed: 43
+    # We set a seed for replicability
+    stock_price: 100
+    # Which is the initial value of the underlying in every simulated path
+    max_stock_price: 400
+    # We force the paths reaching this level to be discarded applying the same cleaning rule as the original code
+    split: [0.70, 0.15, 0.15]
+    # Train / validation / test shares of the simulated paths. The paths are stored sorted by historical
+    # starting day, so the split is chronological in the starting state (test paths start from the most recent days)
+    tc_underlying: 0.05
+    # Which sets the proportional transaction cost for the underlying (in %)
+    tc_options: 2
+    # Which sets the proportional transaction cost for hedging options (in %). This will be overridden by 0.5% variants with --tc-options 0.5
+    version_overrides:
+    # Constants that differ for another underlying, applied by HedgingExperiment to that data version only.
+    # SMI (src/data/smi_build.py, pipeline/run_smi.py): sample averages of the daily 3M CHF rate and of the
+    # forward-implied SMI dividend yield over each estimation sample (the S&P 500 values above are unchanged).
+        smi_jivr:      {r: -0.001629, q: 0.025952}    # 2010-09 to 2026-08
+        smi_jivr_2022: {r: -0.004395, q: 0.027226}    # 2010-09 to 2022-12

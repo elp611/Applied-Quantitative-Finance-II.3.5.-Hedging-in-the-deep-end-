@@ -1,0 +1,36 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 1 full
+    best valid 1.1254 (epoch 18)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 1 no IV
+    best valid 1.3658 (epoch 6)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 2 full
+    best valid 1.4999 (epoch 4)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 2 no IV
+    best valid 1.1201 (epoch 20)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 3 full
+    best valid 1.3746 (epoch 20)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 3 no IV
+    best valid 1.2329 (epoch 18)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 4 full
+    best valid 1.1652 (epoch 17)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 4 no IV
+    best valid 1.4094 (epoch 4)
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_sp_2022)
+  [wrds_sp_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 1 full
+    best valid 1.2312 (epoch 20)
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 1 no IV
+    best valid 1.1528 (epoch 20)
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 2 full
+    best valid 1.1959 (epoch 20)
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 2 no IV
+    best valid 1.1006 (epoch 16)
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 3 full
+    best valid 1.1631 (epoch 20)
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 3 no IV
+    best valid 1.1405 (epoch 18)
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 4 full
+    best valid 1.2630 (epoch 11)
+[wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 4 no IV
+    best valid 1.1859 (epoch 17)

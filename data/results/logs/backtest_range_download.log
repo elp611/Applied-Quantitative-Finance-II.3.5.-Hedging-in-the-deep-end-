@@ -1,0 +1,13 @@
+    histories 2023: 318,822 quotes
+    histories 2024: 375,578 quotes
+    histories 2025: 187,930 quotes
+3020 straddles; 604 days; skipped {'no 63-90 day expiry': 0, 'no straddle strike': 0, 'no 78-95 day call': 0}
+                  count       min      mean       max
+target_moneyness                                     
+0.90              604.0  0.900002  0.900842  0.903894
+0.95              604.0  0.948869  0.949966  0.951108
+1.00              604.0  1.005771  1.010091  1.013180
+1.05              604.0  1.048508  1.049990  1.052170
+1.10              604.0  1.091010  1.098013  1.099998
+ATM subset identical: True
+quotes in histories 882330

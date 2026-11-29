@@ -1,0 +1,64 @@
+underlying, rates, dividend yield
+  1996:     34,722 quotes downloaded ->     34,722 with IV over 252 days
+  1997:     49,588 quotes downloaded ->     49,163 with IV over 251 days
+  1998:     54,023 quotes downloaded ->     53,807 with IV over 251 days
+  1999:     56,585 quotes downloaded ->     56,559 with IV over 252 days
+  2000:     52,885 quotes downloaded ->     52,833 with IV over 252 days
+  2001:     48,650 quotes downloaded ->     48,626 with IV over 248 days
+  2002:     48,947 quotes downloaded ->     48,561 with IV over 250 days
+  2003:     48,754 quotes downloaded ->     48,318 with IV over 250 days
+  2004:     53,081 quotes downloaded ->     52,655 with IV over 250 days
+  2005:     55,368 quotes downloaded ->     55,325 with IV over 252 days
+  2006:     64,395 quotes downloaded ->     64,207 with IV over 251 days
+  2007:     90,116 quotes downloaded ->     89,460 with IV over 250 days
+  2008:    120,624 quotes downloaded ->    120,244 with IV over 253 days
+  2009:    150,210 quotes downloaded ->    149,766 with IV over 252 days
+  2010:    161,002 quotes downloaded ->    160,472 with IV over 252 days
+  2011:    177,267 quotes downloaded ->    175,512 with IV over 252 days
+  2012:    217,150 quotes downloaded ->    215,378 with IV over 250 days
+  2013:    271,267 quotes downloaded ->    269,529 with IV over 252 days
+  2014:    449,907 quotes downloaded ->    447,617 with IV over 252 days
+  2015:    713,873 quotes downloaded ->    710,464 with IV over 252 days
+  2016:    647,562 quotes downloaded ->    639,423 with IV over 252 days
+  2017:    809,077 quotes downloaded ->    797,695 with IV over 251 days
+  2018:  1,269,311 quotes downloaded ->  1,245,964 with IV over 251 days
+  2019:  1,323,202 quotes downloaded ->  1,304,805 with IV over 252 days
+  2020:  1,732,274 quotes downloaded ->  1,693,628 with IV over 253 days
+  2021:  2,061,673 quotes downloaded ->  2,021,254 with IV over 252 days
+  2022:  2,000,240 quotes downloaded ->  1,945,106 with IV over 251 days
+  2023:  1,894,018 quotes downloaded ->  1,842,031 with IV over 250 days
+  2024:  2,403,082 quotes downloaded ->  2,339,437 with IV over 252 days
+  2025:  1,660,732 quotes downloaded ->  1,610,342 with IV over 165 days
+  fitted 1996
+  fitted 1997
+  fitted 1998
+  fitted 1999
+  fitted 2000
+  fitted 2001
+  fitted 2002
+  fitted 2003
+  fitted 2004
+  fitted 2005
+  fitted 2006
+  fitted 2007
+  fitted 2008
+  fitted 2009
+  fitted 2010
+  fitted 2011
+  fitted 2012
+  fitted 2013
+  fitted 2014
+  fitted 2015
+  fitted 2016
+  fitted 2017
+  fitted 2018
+  fitted 2019
+  fitted 2020
+  fitted 2021
+  fitted 2022
+  fitted 2023
+  fitted 2024
+  fitted 2025
+
+7,452 days 1996-01-04 -> 2025-08-29, 18,342,651 quotes
+Saved C:\Users\Lorenzo\Desktop\AQM PROJECT\deep-hedging_with_options-main\data\raw\SPX_update\spx_jivr_daily_wrds.csv

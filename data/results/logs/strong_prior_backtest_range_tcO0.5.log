@@ -1,0 +1,21 @@
+  [wrds_2022 / baseline] straddle_with_call84__tcO0.5: 3020 straddles (dropped {'missing straddle quotes': 0, 'missing call quotes': 0})
+  [wrds_sp_2022 / stronger prior] straddle_with_call84__tcO0.5: 3020 straddles (dropped {'missing straddle quotes': 0, 'missing call quotes': 0})
+  [original / baseline] straddle_with_call84__tcO0.5: 3020 straddles (dropped {'missing straddle quotes': 0, 'missing call quotes': 0})
+  [original / stronger prior] straddle_with_call84__tcO0.5: 3020 straddles (dropped {'missing straddle quotes': 0, 'missing call quotes': 0})
+                          problem     simulator           betas               strategy criterion   value  CI low  CI high                   vs  vs value  diff CI low  diff CI high
+0   HO_C63ATM1_P63ATM1__HI_C84ATM     wrds_2022        baseline    Delta-gamma (daily)    CVaR95  1.5339  1.3789   1.6645  Delta-gamma (daily)    1.5339          NaN           NaN
+1   HO_C63ATM1_P63ATM1__HI_C84ATM     wrds_2022        baseline          Deep RL agent    CVaR95  0.8243  0.7493   0.9047  Delta-gamma (daily)    1.5339      -0.8741       -0.5413
+2   HO_C63ATM1_P63ATM1__HI_C84ATM     wrds_2022        baseline  Deep RL agent (no IV)    CVaR95  0.8528  0.7901   0.9190        Deep RL agent    0.8243      -0.0021        0.0555
+3   HO_C63ATM1_P63ATM1__HI_C84ATM     wrds_2022        baseline  Deep RL agent (no IV)    CVaR95  0.8528  0.7901   0.9190  Delta-gamma (daily)    1.5339      -0.8265       -0.5311
+4   HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_sp_2022  stronger prior    Delta-gamma (daily)    CVaR95  1.5131  1.3635   1.6392  Delta-gamma (daily)    1.5131          NaN           NaN
+5   HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_sp_2022  stronger prior          Deep RL agent    CVaR95  0.8538  0.7750   0.9360  Delta-gamma (daily)    1.5131      -0.8125       -0.5057
+6   HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_sp_2022  stronger prior  Deep RL agent (no IV)    CVaR95  0.8371  0.7692   0.9043        Deep RL agent    0.8538      -0.0482        0.0161
+7   HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_sp_2022  stronger prior  Deep RL agent (no IV)    CVaR95  0.8371  0.7692   0.9043  Delta-gamma (daily)    1.5131      -0.8146       -0.5359
+8   HO_C63ATM1_P63ATM1__HI_C84ATM      original        baseline    Delta-gamma (daily)    CVaR95  1.5339  1.3789   1.6645  Delta-gamma (daily)    1.5339          NaN           NaN
+9   HO_C63ATM1_P63ATM1__HI_C84ATM      original        baseline          Deep RL agent    CVaR95  0.8218  0.7594   0.8906  Delta-gamma (daily)    1.5339      -0.8592       -0.5578
+10  HO_C63ATM1_P63ATM1__HI_C84ATM      original        baseline  Deep RL agent (no IV)    CVaR95  0.8409  0.7748   0.9065        Deep RL agent    0.8218      -0.0014        0.0414
+11  HO_C63ATM1_P63ATM1__HI_C84ATM      original        baseline  Deep RL agent (no IV)    CVaR95  0.8409  0.7748   0.9065  Delta-gamma (daily)    1.5339      -0.8375       -0.5392
+12  HO_C63ATM1_P63ATM1__HI_C84ATM      original  stronger prior    Delta-gamma (daily)    CVaR95  1.5131  1.3635   1.6392  Delta-gamma (daily)    1.5131          NaN           NaN
+13  HO_C63ATM1_P63ATM1__HI_C84ATM      original  stronger prior          Deep RL agent    CVaR95  0.8213  0.7593   0.8902  Delta-gamma (daily)    1.5131      -0.8359       -0.5421
+14  HO_C63ATM1_P63ATM1__HI_C84ATM      original  stronger prior  Deep RL agent (no IV)    CVaR95  0.8399  0.7736   0.9054        Deep RL agent    0.8213      -0.0018        0.0404
+15  HO_C63ATM1_P63ATM1__HI_C84ATM      original  stronger prior  Deep RL agent (no IV)    CVaR95  0.8399  0.7736   0.9054  Delta-gamma (daily)    1.5131      -0.8132       -0.5263

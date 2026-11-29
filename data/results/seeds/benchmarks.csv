@@ -1,0 +1,15 @@
+simulator,problem,option cost %,evaluation,criterion,best benchmark,value
+wrds_2022,HO_C63ATM1_P63ATM1__HI_underlying,,simulated,MSE,Delta (daily),5.475847244262695
+wrds_2022,HO_C63ATM1_P63ATM1__HI_underlying,,backtest ATM,MSE,Delta no-trade,1.5555320978164673
+wrds_2022,HO_C63ATM1_P63ATM1__HI_underlying,,backtest +-10%,MSE,Delta (daily),1.6980969905853271
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,2.0,simulated,CVaR95,Delta-gamma no-trade,2.6124768066406228
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,2.0,backtest ATM,CVaR95,Delta-gamma no-trade,1.6286955692910199
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,0.5,simulated,CVaR95,Delta-gamma no-trade,2.1131290925343813
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,0.5,backtest +-10%,CVaR95,Delta-gamma (daily),1.5338724709504472
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_underlying,,simulated,MSE,Delta (daily),4.709988117218018
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_underlying,,backtest ATM,MSE,Delta (daily),1.578066349029541
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_underlying,,backtest +-10%,MSE,Delta no-trade,1.6635764837265015
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,2.0,simulated,CVaR95,Delta-gamma no-trade,2.4596970431009906
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,2.0,backtest ATM,CVaR95,Delta-gamma no-trade,1.6246073664418907
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,0.5,simulated,CVaR95,Delta-gamma no-trade,1.9268835105895978
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,0.5,backtest +-10%,CVaR95,Delta-gamma (daily),1.5131451033598526

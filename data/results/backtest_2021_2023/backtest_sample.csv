@@ -1,0 +1,5 @@
+problem,simulator,straddles,missing straddle quotes,missing call quotes,stale straddle quote-days %,stale call quote-days %
+HO_C63ATM1_P63ATM1__HI_underlying,wrds_2020,649,0,0,0.0,0.0
+HO_C63ATM1_P63ATM1__HI_underlying,original,649,0,0,0.0,0.0
+HO_C63ATM1_P63ATM1__HI_C84ATM,wrds_2020,649,0,0,0.0,0.0
+HO_C63ATM1_P63ATM1__HI_C84ATM,original,649,0,0,0.0,0.0

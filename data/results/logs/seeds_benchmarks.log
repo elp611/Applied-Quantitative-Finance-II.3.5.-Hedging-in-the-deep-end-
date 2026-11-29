@@ -1,0 +1,26 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+{'simulator': 'wrds_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_underlying', 'option cost %': nan, 'evaluation': 'simulated', 'criterion': 'MSE', 'best benchmark': 'Delta no-trade', 'value': 5.4758405685424805}
+{'simulator': 'wrds_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_underlying', 'option cost %': nan, 'evaluation': 'backtest ATM', 'criterion': 'MSE', 'best benchmark': 'Delta (daily)', 'value': 1.5787928104400635}
+{'simulator': 'wrds_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_underlying', 'option cost %': nan, 'evaluation': 'backtest +-10%', 'criterion': 'MSE', 'best benchmark': 'Delta (daily)', 'value': 1.6980969905853271}
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+{'simulator': 'wrds_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 2, 'evaluation': 'simulated', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma no-trade', 'value': np.float32(2.6123602)}
+{'simulator': 'wrds_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 2, 'evaluation': 'backtest ATM', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma no-trade', 'value': np.float32(1.625114)}
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+{'simulator': 'wrds_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 0.5, 'evaluation': 'simulated', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma no-trade', 'value': np.float32(2.1132417)}
+{'simulator': 'wrds_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 0.5, 'evaluation': 'backtest +-10%', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma (daily)', 'value': np.float32(1.5338725)}
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_sp_2022)
+  [wrds_sp_2022] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+{'simulator': 'wrds_sp_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_underlying', 'option cost %': nan, 'evaluation': 'simulated', 'criterion': 'MSE', 'best benchmark': 'Delta no-trade', 'value': 4.7095465660095215}
+{'simulator': 'wrds_sp_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_underlying', 'option cost %': nan, 'evaluation': 'backtest ATM', 'criterion': 'MSE', 'best benchmark': 'Delta (daily)', 'value': 1.578066349029541}
+{'simulator': 'wrds_sp_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_underlying', 'option cost %': nan, 'evaluation': 'backtest +-10%', 'criterion': 'MSE', 'best benchmark': 'Delta (daily)', 'value': 1.7042385339736938}
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_sp_2022)
+  [wrds_sp_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+{'simulator': 'wrds_sp_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 2, 'evaluation': 'simulated', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma no-trade', 'value': np.float32(2.4608297)}
+{'simulator': 'wrds_sp_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 2, 'evaluation': 'backtest ATM', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma no-trade', 'value': np.float32(1.6180078)}
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_sp_2022)
+  [wrds_sp_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+{'simulator': 'wrds_sp_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 0.5, 'evaluation': 'simulated', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma no-trade', 'value': np.float32(1.9268835)}
+{'simulator': 'wrds_sp_2022', 'problem': 'HO_C63ATM1_P63ATM1__HI_C84ATM', 'option cost %': 0.5, 'evaluation': 'backtest +-10%', 'criterion': 'CVaR95', 'best benchmark': 'Delta-gamma (daily)', 'value': np.float32(1.513145)}

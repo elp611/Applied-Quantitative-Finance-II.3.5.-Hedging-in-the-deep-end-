@@ -1,0 +1,96 @@
+{
+  "model": {
+    "class": "DeepHedgingAgent",
+    "network": "RNNFNN",
+    "standardize": false,
+    "feature_idx": [
+      0,
+      1,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "dropout_active_p": 0.0,
+    "no_trade_sharpness": 1000.0
+  },
+  "agent_cfg": {
+    "hedged_options_maturities": [
+      63,
+      63
+    ],
+    "hedged_option_types": [
+      false,
+      true
+    ],
+    "hedged_moneyness": [
+      "ATM",
+      "ATM"
+    ],
+    "hedged_positions": [
+      1,
+      1
+    ],
+    "hedging_instruments_maturity": [
+      84
+    ],
+    "hedging_option_types": [
+      false
+    ],
+    "hedging_option_moneyness": [
+      "ATM"
+    ],
+    "network": "RNNFNN",
+    "batch_size": 1000,
+    "nbs_units": 56,
+    "loss_type": "CVaR",
+    "riskaversion": 0.95,
+    "lr": 0.0005,
+    "dropout_par": 0.5,
+    "apply_dropout": false,
+    "epochs": 20,
+    "sharpness": 1000.0,
+    "agent_initial_threshold": 0.001,
+    "initial_threshold": 2.7,
+    "gamma_floor": 0.001,
+    "threshold_selection": "fixed"
+  },
+  "settings": {
+    "data_version": "smi_jivr",
+    "number_simulations": 50000,
+    "number_days": 63,
+    "sigma_convention": "corrected",
+    "vol_lower_bound": 0.01,
+    "size_step": "1/252",
+    "r": -0.001629,
+    "q": 0.025952,
+    "seed": 43,
+    "stock_price": 100,
+    "max_stock_price": 400,
+    "split": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "tc_underlying": 0.05,
+    "tc_options": 2,
+    "delta": 0.003968253968253968,
+    "tc": [
+      0.0005,
+      0.02
+    ]
+  },
+  "seed": 1,
+  "torch": "2.9.1+cpu",
+  "selected_epoch": 19,
+  "selection_rule": "valid_loss with inference=True (deployed execution rule)",
+  "metrics_at_selection": {
+    "epoch": 19.0,
+    "train_loss": 1.1384303017003186,
+    "valid_loss": 1.0539943259557079,
+    "valid_loss_smooth": 1.051415258884429,
+    "threshold": 0.017833976075053215,
+    "seconds": 537.8975276947021
+  }
+}

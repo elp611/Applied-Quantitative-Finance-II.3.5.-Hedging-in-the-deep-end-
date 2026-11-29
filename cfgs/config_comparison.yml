@@ -1,0 +1,12 @@
+# ---------------------------------------------------------------------------
+# We configure the comparison between old and new data (for clarification purposes check in pipeline/run_comparison.py)
+# ---------------------------------------------------------------------------
+comparison:
+    data_versions: ["original", "wrds"] # Either the original data provided along with Francois et al. (2025) or our re-estimation on WRDS OptionMetrics data
+    # We specify the hedging problems to run, noting that each entry points to an agent configuration file
+    setups:
+        straddle_underlying_only: "config_agent.yml"
+        straddle_with_call84: "config_delta_gamma.yml"
+    train_deep_agent: true
+    cross_evaluation: true
+    # This means that we evaluate each trained agent also on the test paths of the other data version

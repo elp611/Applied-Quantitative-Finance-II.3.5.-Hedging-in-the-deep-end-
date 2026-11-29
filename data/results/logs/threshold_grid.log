@@ -1,0 +1,53 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (original)
+  [original] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds)
+  [wrds] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+data_version  threshold  CVaR95 valid  CVaR95 test
+    original       0.00        3.2040       3.3550
+    original       0.25        3.0351       3.0948
+    original       0.50        2.8807       2.9034
+    original       1.00        2.6398       2.6328
+    original       1.50        2.4139       2.4994
+    original       2.00        2.2678       2.4332
+    original       2.50        2.0811       2.2886
+    original       2.70        2.0409       2.2876
+    original       3.00        1.9979       2.2943
+    original       3.50        2.1805       4.8027
+    original       4.00        7.7766      10.7627
+    original       5.00        9.1272      11.6258
+    original       7.50        9.2579      11.7851
+    original      10.00        9.2564      11.7851
+        wrds       0.00        3.8490       3.7086
+        wrds       0.25        3.5639       3.5038
+        wrds       0.50        3.3293       3.3265
+        wrds       1.00        3.0221       3.0009
+        wrds       1.50        2.8104       2.7452
+        wrds       2.00        2.7137       2.6104
+        wrds       2.50        2.5029       2.3933
+        wrds       2.70        2.4286       2.2754
+        wrds       3.00        2.4490       2.2390
+        wrds       3.50        4.9479       3.2963
+        wrds       4.00       10.8058      10.3433
+        wrds       5.00       11.7573      11.6429
+        wrds       7.50       12.0447      11.7562
+        wrds      10.00       11.9874      11.7388
+   wrds_2022       0.00        3.0491       4.3071
+   wrds_2022       0.25        2.8884       4.0259
+   wrds_2022       0.50        2.7456       3.7943
+   wrds_2022       1.00        2.4923       3.4148
+   wrds_2022       1.50        2.2912       3.1490
+   wrds_2022       2.00        2.1814       2.9552
+   wrds_2022       2.50        1.9840       2.6452
+   wrds_2022       2.70        1.9124       2.6125
+   wrds_2022       3.00        1.8717       2.5686
+   wrds_2022       3.50        2.4050       6.3469
+   wrds_2022       4.00        8.8084      13.4044
+   wrds_2022       5.00        9.8972      14.1404
+   wrds_2022       7.50        9.9875      14.3035
+   wrds_2022      10.00        9.9896      14.3035
+data_version  median    p5   p95   min   max
+    original   3.614 3.483 3.679 3.307 3.707
+        wrds   3.581 3.400 3.702 3.180 3.736
+   wrds_2022   3.624 3.467 3.703 3.305 3.736

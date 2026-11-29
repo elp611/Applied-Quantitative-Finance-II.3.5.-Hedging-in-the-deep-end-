@@ -1,0 +1,22 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43_68b9541710.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 0 full
+    best valid 1.5015 (epoch 19)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 0 no IV
+    best valid 1.4703 (epoch 20)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 1 full
+    best valid 1.5361 (epoch 19)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 1 no IV
+    best valid 1.4737 (epoch 20)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 2 full
+    best valid 1.5419 (epoch 18)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 2 no IV
+    best valid 1.5029 (epoch 20)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 3 full
+    best valid 1.4929 (epoch 19)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 3 no IV
+    best valid 1.4624 (epoch 19)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 4 full
+    best valid 1.5600 (epoch 20)
+[wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying] seed 4 no IV
+    best valid 1.5376 (epoch 19)

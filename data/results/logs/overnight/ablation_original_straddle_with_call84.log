@@ -1,0 +1,11 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43_0e5e692c3b.npz (original)
+  [original] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  data_version                        problem               strategy  Avg P&L  Std P&L  CVaR95     MSE    SMSE  Avg cost  Rebalancing underlying %  Rebalancing option %  Tracking-error breach %
+0     original  HO_C63ATM1_P63ATM1__HI_C84ATM    Delta-gamma (daily)  -0.9536   1.2666  3.3550  2.5135  1.9152    1.0976                   99.9998               99.0968                     0.00
+1     original  HO_C63ATM1_P63ATM1__HI_C84ATM   Delta-gamma no-trade  -0.4760   1.3267  2.2876  1.9867  0.9533    0.6452                    1.6211                1.6211                     0.00
+2     original  HO_C63ATM1_P63ATM1__HI_C84ATM          Deep RL agent  -0.0182   1.1510  1.1670  1.3252  0.2440    0.4317                   57.4460               57.4361                     0.12
+3     original  HO_C63ATM1_P63ATM1__HI_C84ATM  Deep RL agent (no IV)  -0.0726   1.0687  1.3765  1.1475  0.3138    0.4194                   36.4589               36.4499                     0.00
+  data_version                        problem criterion               strategy   value  CI low  CI high                    vs  vs value  diff CI low  diff CI high  test paths
+0     original  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95  Deep RL agent (no IV)  1.3765  1.3155   1.4445         Deep RL agent    1.1670       0.1620        0.2650        7500
+1     original  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95  Deep RL agent (no IV)  1.3765  1.3155   1.4445  Delta-gamma no-trade    2.2876      -0.9939       -0.8244        7500
+2     original  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95          Deep RL agent  1.1670  1.1143   1.2231  Delta-gamma no-trade    2.2876      -1.1999       -1.0415        7500

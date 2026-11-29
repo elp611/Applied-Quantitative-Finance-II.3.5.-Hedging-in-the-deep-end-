@@ -1,0 +1,11 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43_68b9541710.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+  data_version                            problem               strategy  Avg P&L  Std P&L  CVaR95     MSE    SMSE  Avg cost  Rebalancing underlying %  Tracking-error breach %
+0    wrds_2022  HO_C63ATM1_P63ATM1__HI_underlying          Delta (daily)   0.5943   2.2633  5.4694  5.4758  3.0250    0.2290                  100.0000                   1.2267
+1    wrds_2022  HO_C63ATM1_P63ATM1__HI_underlying         Delta no-trade   0.6074   2.2667  5.4602  5.5071  3.0226    0.2164                   63.3039                   1.2133
+2    wrds_2022  HO_C63ATM1_P63ATM1__HI_underlying          Deep RL agent   0.4288   2.0919  4.1300  4.5601  2.7164    0.2541                  100.0000                   1.3600
+3    wrds_2022  HO_C63ATM1_P63ATM1__HI_underlying  Deep RL agent (no IV)   0.4320   1.7715  3.9068  3.3248  1.5140    0.2601                   99.9961                   1.2800
+  data_version                            problem criterion               strategy   value  CI low  CI high             vs  vs value  diff CI low  diff CI high  test paths
+0    wrds_2022  HO_C63ATM1_P63ATM1__HI_underlying       MSE  Deep RL agent (no IV)  3.3248  2.8800   3.9249  Deep RL agent    4.5601      -3.9493        0.1791        7500
+1    wrds_2022  HO_C63ATM1_P63ATM1__HI_underlying       MSE  Deep RL agent (no IV)  3.3248  2.8800   3.9249  Delta (daily)    5.4758      -3.3844       -1.3566        7500
+2    wrds_2022  HO_C63ATM1_P63ATM1__HI_underlying       MSE          Deep RL agent  4.5601  2.8808   7.7781  Delta (daily)    5.4758      -2.0790        0.9785        7500

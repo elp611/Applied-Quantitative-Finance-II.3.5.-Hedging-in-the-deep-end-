@@ -1,0 +1,18 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43_7c92dd0a80.npz (smi_jivr_2022)
+  [smi_jivr_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 1 full
+    best valid 1.3981 (epoch 4)
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 1 no IV
+    best valid 1.1580 (epoch 19)
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 2 full
+    best valid 1.1324 (epoch 18)
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 2 no IV
+    best valid 1.1237 (epoch 18)
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 3 full
+    best valid 1.2737 (epoch 20)
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 3 no IV
+    best valid 1.2480 (epoch 16)
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 4 full
+    best valid 1.1996 (epoch 18)
+[smi_jivr_2022 HO_C63ATM1_P63ATM1__HI_C84ATM] seed 4 no IV
+    best valid 1.2720 (epoch 16)

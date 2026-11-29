@@ -1,0 +1,32 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (original)
+  [original] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  [original] training Deep RL agent (no IV) (RNNFNN, CVaR)
+    epoch   1  train CVaR 12.7322  valid 8.5360  threshold 0.0001  (31s)  *saved*
+    epoch   2  train CVaR 9.2486  valid 4.7334  threshold 0.0040  (67s)  *saved*
+    epoch   3  train CVaR 4.0442  valid 2.3279  threshold 0.0104  (103s)  *saved*
+    epoch   4  train CVaR 2.3548  valid 1.5492  threshold 0.0166  (140s)  *saved*
+    epoch   5  train CVaR 1.7700  valid 1.5368  threshold 0.0231  (172s)  *saved*
+    epoch   6  train CVaR 1.8117  valid 1.3076  threshold 0.0187  (206s)  *saved*
+    epoch   7  train CVaR 1.6574  valid 1.3055  threshold 0.0189  (238s)  *saved*
+    epoch   8  train CVaR 1.5995  valid 1.2469  threshold 0.0188  (271s)  *saved*
+    epoch   9  train CVaR 1.5540  valid 1.2303  threshold 0.0191  (304s)  *saved*
+    epoch  10  train CVaR 1.5269  valid 1.2191  threshold 0.0183  (336s)  *saved*
+    epoch  11  train CVaR 1.4910  valid 1.1996  threshold 0.0187  (368s)  *saved*
+    epoch  12  train CVaR 1.4879  valid 1.2564  threshold 0.0199  (400s)
+    epoch  13  train CVaR 1.5661  valid 1.2855  threshold 0.0264  (432s)
+    epoch  14  train CVaR 1.5428  valid 1.2620  threshold 0.0284  (464s)
+    epoch  15  train CVaR 1.4767  valid 1.2323  threshold 0.0282  (496s)
+    epoch  16  train CVaR 2.0164  valid 1.1823  threshold 0.0244  (528s)  *saved*
+    epoch  17  train CVaR 1.4813  valid 1.2050  threshold 0.0249  (561s)
+    epoch  18  train CVaR 1.4876  valid 1.1713  threshold 0.0238  (592s)  *saved*
+    epoch  19  train CVaR 1.4681  valid 1.3410  threshold 0.0249  (622s)
+    epoch  20  train CVaR 1.4864  valid 1.2153  threshold 0.0260  (639s)
+  data_version                        problem               strategy  Avg P&L  Std P&L  CVaR95     MSE    SMSE  Avg cost  Rebalancing underlying %  Rebalancing option %  Tracking-error breach %
+0     original  HO_C63ATM1_P63ATM1__HI_C84ATM    Delta-gamma (daily)  -0.9536   1.2666  3.3550  2.5135  1.9152    1.0976                   99.9998               99.0968                   0.0000
+1     original  HO_C63ATM1_P63ATM1__HI_C84ATM   Delta-gamma no-trade  -0.4759   1.3269  2.2876  1.9871  0.9535    0.6451                    1.6176                1.6176                   0.0000
+2     original  HO_C63ATM1_P63ATM1__HI_C84ATM          Deep RL agent  -0.0633   1.1185  1.2436  1.2551  0.2935    0.4328                   58.2957               58.2847                   0.0533
+3     original  HO_C63ATM1_P63ATM1__HI_C84ATM  Deep RL agent (no IV)  -0.0588   1.0708  1.2391  1.1502  0.2734    0.4500                   56.9604               56.9505                   0.0267
+  data_version                        problem criterion               strategy   value  CI low  CI high                    vs  vs value  diff CI low  diff CI high  test paths
+0     original  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95  Deep RL agent (no IV)  1.2391  1.1866   1.2944         Deep RL agent    1.2436      -0.0361        0.0271        7500
+1     original  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95  Deep RL agent (no IV)  1.2391  1.1866   1.2944  Delta-gamma no-trade    2.2876      -1.1300       -0.9669        7500
+2     original  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95          Deep RL agent  1.2436  1.1878   1.3064  Delta-gamma no-trade    2.2876      -1.1227       -0.9584        7500

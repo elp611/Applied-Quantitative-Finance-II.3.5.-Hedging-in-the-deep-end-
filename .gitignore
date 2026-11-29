@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+.ipynb_checkpoints/
+
+# Large or licensed data that is rebuilt by the pipelines (see README)
+data/processed/*
+data/interim/*
+data/raw/smi/*
+!data/processed/.gitignore
+!data/interim/.gitignore
+!data/raw/smi/.gitignore
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

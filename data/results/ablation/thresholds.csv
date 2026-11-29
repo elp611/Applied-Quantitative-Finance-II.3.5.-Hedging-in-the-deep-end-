@@ -1,0 +1,40 @@
+data_version,problem,strategy,initial threshold,learned threshold,file
+original,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent,0.001,0.019626840949058533,models/original/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent.pt
+original,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent (no IV),0.001,0.031100882217288017,models/original/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent_no_iv.pt
+original,HO_C63ATM1_P63ATM1__HI_C84ATM,Delta-gamma no-trade,2.7,2.700000047683716,models/original/HO_C63ATM1_P63ATM1__HI_C84ATM/delta_gamma_no_trade.pt
+original,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Deep RL agent,0.001,0.023874428123235703,models/original/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/deep_agent.pt
+original,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Deep RL agent (no IV),0.001,0.009691977873444557,models/original/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/deep_agent_no_iv.pt
+original,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Delta-gamma no-trade,2.7,2.700000047683716,models/original/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/delta_gamma_no_trade.pt
+original,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent,0.001,0.0,models/original/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent.pt
+original,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent (no IV),0.001,0.0,models/original/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent_no_iv.pt
+original,HO_C63ATM1_P63ATM1__HI_underlying,Delta no-trade,0.001,0.0017916978104040027,models/original/HO_C63ATM1_P63ATM1__HI_underlying/delta_gamma_no_trade.pt
+wrds,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent,0.001,0.022039487957954407,models/wrds/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent.pt
+wrds,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent (no IV),0.001,0.01791205443441868,models/wrds/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent_no_iv.pt
+wrds,HO_C63ATM1_P63ATM1__HI_C84ATM,Delta-gamma no-trade,2.7,2.700000047683716,models/wrds/HO_C63ATM1_P63ATM1__HI_C84ATM/delta_gamma_no_trade.pt
+wrds,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent,0.001,0.0,models/wrds/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent.pt
+wrds,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent (no IV),0.001,0.0006688287248834968,models/wrds/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent_no_iv.pt
+wrds,HO_C63ATM1_P63ATM1__HI_underlying,Delta no-trade,0.001,0.060279782861471176,models/wrds/HO_C63ATM1_P63ATM1__HI_underlying/delta_gamma_no_trade.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent,0.001,0.018175145611166954,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent (no IV),0.001,0.018181420862674713,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent_no_iv.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,Delta-gamma no-trade,2.7,2.700000047683716,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_C84ATM/delta_gamma_no_trade.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Deep RL agent,0.001,0.01535999495536089,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/deep_agent.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Deep RL agent (no IV),0.001,0.029103826731443405,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/deep_agent_no_iv.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Delta-gamma no-trade,2.7,2.700000047683716,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/delta_gamma_no_trade.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent,0.001,0.0,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent (no IV),0.001,2.0319092072895728e-05,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent_no_iv.pt
+wrds_2022,HO_C63ATM1_P63ATM1__HI_underlying,Delta no-trade,0.001,0.031445540487766266,models/wrds_2022/HO_C63ATM1_P63ATM1__HI_underlying/delta_gamma_no_trade.pt
+wrds_sp,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent,0.001,0.02100745216012001,models/wrds_sp/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent.pt
+wrds_sp,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent (no IV),0.001,0.01748194359242916,models/wrds_sp/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent_no_iv.pt
+wrds_sp,HO_C63ATM1_P63ATM1__HI_C84ATM,Delta-gamma no-trade,2.7,2.700000047683716,models/wrds_sp/HO_C63ATM1_P63ATM1__HI_C84ATM/delta_gamma_no_trade.pt
+wrds_sp,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent,0.001,0.0,models/wrds_sp/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent.pt
+wrds_sp,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent (no IV),0.001,5.4343981901183724e-05,models/wrds_sp/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent_no_iv.pt
+wrds_sp,HO_C63ATM1_P63ATM1__HI_underlying,Delta no-trade,0.001,0.03209972009062767,models/wrds_sp/HO_C63ATM1_P63ATM1__HI_underlying/delta_gamma_no_trade.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent,0.001,0.021737705916166306,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,Deep RL agent (no IV),0.001,0.027008812874555588,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_C84ATM/deep_agent_no_iv.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM,Delta-gamma no-trade,2.7,2.700000047683716,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_C84ATM/delta_gamma_no_trade.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Deep RL agent,0.001,0.02213592827320099,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/deep_agent.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Deep RL agent (no IV),0.001,0.016497625038027763,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/deep_agent_no_iv.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5,Delta-gamma no-trade,2.7,2.700000047683716,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_C84ATM__tcO0.5/delta_gamma_no_trade.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent,0.001,0.0,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_underlying,Deep RL agent (no IV),0.001,0.0,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_underlying/deep_agent_no_iv.pt
+wrds_sp_2022,HO_C63ATM1_P63ATM1__HI_underlying,Delta no-trade,0.001,0.055869121104478836,models/wrds_sp_2022/HO_C63ATM1_P63ATM1__HI_underlying/delta_gamma_no_trade.pt

@@ -1,0 +1,41 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying tc=2 simulated: full 3.842±0.746, no IV 4.315±2.609, diff +0.473 [-3.086, +4.032] IV helps in 2/5
+wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying tc=2 backtest ATM: full 0.931±0.063, no IV 1.120±0.078, diff +0.189 [+0.031, +0.347] IV helps in 5/5
+wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying tc=2 backtest +-10%: full 0.964±0.040, no IV 1.278±0.226, diff +0.315 [+0.057, +0.572] IV helps in 5/5
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=2 simulated: full 1.651±0.243, no IV 1.581±0.102, diff -0.070 [-0.430, +0.290] IV helps in 2/5
+wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=2 backtest ATM: full 1.181±0.134, no IV 1.158±0.078, diff -0.023 [-0.272, +0.226] IV helps in 2/5
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=0.5 simulated: full 1.127±0.011, no IV 1.201±0.059, diff +0.074 [-0.005, +0.153] IV helps in 5/5
+wrds_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=0.5 backtest +-10%: full 0.814±0.043, no IV 0.839±0.081, diff +0.025 [-0.118, +0.167] IV helps in 4/5
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_sp_2022)
+  [wrds_sp_2022] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_underlying tc=2 simulated: full 2.690±0.223, no IV 2.860±0.263, diff +0.170 [-0.299, +0.638] IV helps in 4/5
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_underlying tc=2 backtest ATM: full 0.918±0.134, no IV 0.980±0.099, diff +0.062 [-0.125, +0.250] IV helps in 3/5
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_underlying tc=2 backtest +-10%: full 0.907±0.119, no IV 1.060±0.161, diff +0.152 [+0.037, +0.268] IV helps in 5/5
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_sp_2022)
+  [wrds_sp_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=2 simulated: full 1.451±0.075, no IV 1.341±0.050, diff -0.110 [-0.205, -0.015] IV helps in 0/5
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=2 backtest ATM: full 1.105±0.023, no IV 1.045±0.013, diff -0.060 [-0.090, -0.031] IV helps in 0/5
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_sp_2022)
+  [wrds_sp_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=0.5 simulated: full 1.048±0.039, no IV 1.066±0.063, diff +0.018 [-0.097, +0.133] IV helps in 3/5
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_C84ATM tc=0.5 backtest +-10%: full 0.842±0.021, no IV 0.843±0.064, diff +0.001 [-0.086, +0.087] IV helps in 2/5
+   simulator                           problem  option cost %     evaluation criterion  full mean  full sd  no_iv mean  no_iv sd  diff mean  diff seed-t CI low  diff seed-t CI high  diff boot CI low  diff boot CI high  seeds IV helps (diff > 0)  seeds IV helps significantly  seeds IV hurts significantly
+   wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying            NaN      simulated       MSE      3.842    0.746       4.315     2.609      0.473              -3.086                4.032             0.168              0.893                          2                             1                             1
+   wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying            NaN   backtest ATM       MSE      0.931    0.063       1.120     0.078      0.189               0.031                0.347             0.056              0.356                          5                             2                             0
+   wrds_2022 HO_C63ATM1_P63ATM1__HI_underlying            NaN backtest +-10%       MSE      0.964    0.040       1.278     0.226      0.315               0.057                0.572             0.105              0.605                          5                             5                             0
+   wrds_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            2.0      simulated    CVaR95      1.651    0.243       1.581     0.102     -0.070              -0.430                0.290            -0.108             -0.038                          2                             2                             3
+   wrds_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            2.0   backtest ATM    CVaR95      1.181    0.134       1.158     0.078     -0.023              -0.272                0.226            -0.060              0.015                          2                             2                             3
+   wrds_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            0.5      simulated    CVaR95      1.127    0.011       1.201     0.059      0.074              -0.005                0.153             0.048              0.103                          5                             3                             0
+   wrds_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            0.5 backtest +-10%    CVaR95      0.814    0.043       0.839     0.081      0.025              -0.118                0.167            -0.001              0.047                          4                             2                             1
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_underlying            NaN      simulated       MSE      2.690    0.223       2.860     0.263      0.170              -0.299                0.638            -0.064              0.531                          4                             1                             1
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_underlying            NaN   backtest ATM       MSE      0.918    0.134       0.980     0.099      0.062              -0.125                0.250            -0.001              0.138                          3                             2                             0
+wrds_sp_2022 HO_C63ATM1_P63ATM1__HI_underlying            NaN backtest +-10%       MSE      0.907    0.119       1.060     0.161      0.152               0.037                0.268             0.033              0.314                          5                             2                             0
+wrds_sp_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            2.0      simulated    CVaR95      1.451    0.075       1.341     0.050     -0.110              -0.205               -0.015            -0.148             -0.062                          0                             0                             4
+wrds_sp_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            2.0   backtest ATM    CVaR95      1.105    0.023       1.045     0.013     -0.060              -0.090               -0.031            -0.148              0.012                          0                             0                             2
+wrds_sp_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            0.5      simulated    CVaR95      1.048    0.039       1.066     0.063      0.018              -0.097                0.133             0.005              0.031                          3                             3                             2
+wrds_sp_2022     HO_C63ATM1_P63ATM1__HI_C84ATM            0.5 backtest +-10%    CVaR95      0.842    0.021       0.843     0.064      0.001              -0.086                0.087            -0.017              0.018                          2                             1                             1

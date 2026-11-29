@@ -1,0 +1,19 @@
+08:02:02 TRAINING begins
+08:02:02 START sp_seeds_call2_base
+08:02:02 START sp_seeds_call05_base
+08:02:02 START sp_seeds_call2_drop
+08:02:02 START sp_seeds_call05_drop
+08:56:40 END   sp_seeds_call05_base (exit 0)
+08:56:40 START sp_seeds_stock_base
+08:56:42 END   sp_seeds_call2_base (exit 0)
+08:56:42 START sp_seeds_stock_drop
+09:37:39 END   sp_seeds_call2_drop (exit 0)
+09:37:50 END   sp_seeds_call05_drop (exit 0)
+09:41:27 END   sp_seeds_stock_base (exit 0)
+10:00:22 END   sp_seeds_stock_drop (exit 0)
+10:00:22 TRAINING done
+10:00:22 START seeds_evaluate
+10:24:18 END   seeds_evaluate (exit 0)
+10:24:18 START seeds_drop_evaluate
+10:48:58 END   seeds_drop_evaluate (exit 0)
+10:48:58 ALL DONE

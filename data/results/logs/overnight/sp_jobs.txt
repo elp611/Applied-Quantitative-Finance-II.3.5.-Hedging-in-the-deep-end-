@@ -1,0 +1,6 @@
+run sp_seeds_call2_base "python -u pipeline/run_seeds.py train --version wrds_sp_2022 --setup straddle_with_call84 --seeds 1 2 3 4 --threads 4"
+run sp_seeds_call05_base "python -u pipeline/run_seeds.py train --version wrds_sp_2022 --setup straddle_with_call84 --tc-options 0.5 --seeds 1 2 3 4 --threads 4"
+run sp_seeds_call2_drop "python -u pipeline/run_seeds.py train --dropout --version wrds_sp_2022 --setup straddle_with_call84 --seeds 0 1 2 3 4 --threads 4"
+run sp_seeds_call05_drop "python -u pipeline/run_seeds.py train --dropout --version wrds_sp_2022 --setup straddle_with_call84 --tc-options 0.5 --seeds 0 1 2 3 4 --threads 4"
+run sp_seeds_stock_base "python -u pipeline/run_seeds.py train --version wrds_sp_2022 --setup straddle_underlying_only --seeds 1 2 3 4 --threads 4"
+run sp_seeds_stock_drop "python -u pipeline/run_seeds.py train --dropout --version wrds_sp_2022 --setup straddle_underlying_only --seeds 0 1 2 3 4 --threads 4"

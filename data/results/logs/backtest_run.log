@@ -1,0 +1,126 @@
+1) Historical contracts
+  604 straddles, inception 2023-01-03 -> 2025-05-30; skipped days: None
+2) Training on simulator 'wrds_2022' - straddle_underlying_only
+Simulating JIVR market - data version 'wrds_2022'
+  61,128 paths (9 per historical day, 6,792 days), 63 steps
+  61,126 paths after cleaning (0.00% dropped)
+  saved C:\Users\Lorenzo\Desktop\AQM PROJECT\deep_hedging_replication\data\processed\wrds_2022\jivr_paths_63d_50000paths_seed43.npz
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+  [wrds_2022] training Delta no-trade threshold
+    epoch   1  train MSE 4.7807  valid 2.5526  threshold 0.0015  (3s)  *saved*
+    epoch   2  train MSE 4.7805  valid 2.5524  threshold 0.0043  (7s)  *saved*
+    epoch   3  train MSE 4.7802  valid 2.5524  threshold 0.0040  (10s)
+    epoch   4  train MSE 4.7802  valid 2.5523  threshold 0.0052  (13s)  *saved*
+    epoch   5  train MSE 4.7803  valid 2.5523  threshold 0.0051  (16s)
+    epoch   6  train MSE 4.7802  valid 2.5523  threshold 0.0048  (19s)
+    epoch   7  train MSE 4.7802  valid 2.5524  threshold 0.0044  (22s)
+    epoch   8  train MSE 4.7802  valid 2.5523  threshold 0.0059  (24s)  *saved*
+    epoch   9  train MSE 4.7803  valid 2.5523  threshold 0.0054  (26s)
+    epoch  10  train MSE 4.7802  valid 2.5525  threshold 0.0027  (28s)
+    epoch  11  train MSE 4.7804  valid 2.5524  threshold 0.0040  (30s)
+    epoch  12  train MSE 4.7801  valid 2.5523  threshold 0.0052  (33s)
+    epoch  13  train MSE 4.7805  valid 2.5524  threshold 0.0033  (35s)
+    epoch  14  train MSE 4.7803  valid 2.5524  threshold 0.0034  (37s)
+    epoch  15  train MSE 4.7807  valid 2.5523  threshold 0.0077  (39s)  *saved*
+    epoch  16  train MSE 4.7808  valid 2.5525  threshold 0.0026  (41s)
+    epoch  17  train MSE 4.7805  valid 2.5523  threshold 0.0052  (44s)
+    epoch  18  train MSE 4.7804  valid 2.5524  threshold 0.0041  (46s)
+    epoch  19  train MSE 4.7803  valid 2.5523  threshold 0.0048  (48s)
+    epoch  20  train MSE 4.7803  valid 2.5524  threshold 0.0047  (51s)
+  [wrds_2022] training deep agent (RNNFNN, MSE)
+    epoch   1  train MSE 29.8571  valid 15.9592  threshold 0.0000  (25s)  *saved*
+    epoch   2  train MSE 28.7260  valid 14.8996  threshold 0.0000  (56s)  *saved*
+    epoch   3  train MSE 20.6120  valid 7.8459  threshold 0.0000  (74s)  *saved*
+    epoch   4  train MSE 9.5095  valid 3.6478  threshold 0.0000  (98s)  *saved*
+    epoch   5  train MSE 5.2842  valid 2.0875  threshold 0.0000  (123s)  *saved*
+    epoch   6  train MSE 3.8910  valid 1.8666  threshold 0.0000  (148s)  *saved*
+    epoch   7  train MSE 3.5401  valid 1.7320  threshold 0.0000  (171s)  *saved*
+    epoch   8  train MSE 4.0039  valid 1.8650  threshold 0.0002  (198s)
+    epoch   9  train MSE 3.3874  valid 1.7460  threshold 0.0000  (221s)
+    epoch  10  train MSE 3.2615  valid 1.7134  threshold 0.0000  (243s)  *saved*
+    epoch  11  train MSE 3.1288  valid 1.6634  threshold 0.0000  (266s)  *saved*
+    epoch  12  train MSE 3.0179  valid 1.6448  threshold 0.0000  (288s)  *saved*
+    epoch  13  train MSE 2.9554  valid 1.6467  threshold 0.0000  (310s)
+    epoch  14  train MSE 2.8954  valid 1.6706  threshold 0.0000  (333s)
+    epoch  15  train MSE 2.8729  valid 1.6844  threshold 0.0000  (355s)
+    epoch  16  train MSE 2.8106  valid 1.6678  threshold 0.0000  (379s)
+    epoch  17  train MSE 2.8588  valid 1.6614  threshold 0.0000  (401s)
+    epoch  18  train MSE 2.7933  valid 1.6488  threshold 0.0000  (424s)
+    epoch  19  train MSE 2.7606  valid 1.6650  threshold 0.0000  (447s)
+    epoch  20  train MSE 2.9112  valid 1.6483  threshold 0.0000  (469s)
+  [wrds_2022] straddle_underlying_only: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0})
+  [original] straddle_underlying_only: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0})
+2) Training on simulator 'wrds_2022' - straddle_with_call84
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  [wrds_2022] training Delta-gamma no-trade threshold
+    epoch   1  train CVaR 2.8357  valid 1.9143  threshold 2.6981  (6s)  *saved*
+    epoch   2  train CVaR 2.8345  valid 1.9132  threshold 2.7012  (12s)  *saved*
+    epoch   3  train CVaR 2.8350  valid 1.9133  threshold 2.7013  (19s)
+    epoch   4  train CVaR 2.8345  valid 1.9131  threshold 2.7013  (25s)  *saved*
+    epoch   5  train CVaR 2.8350  valid 1.9136  threshold 2.7011  (30s)
+    epoch   6  train CVaR 2.8341  valid 1.9111  threshold 2.7063  (36s)  *saved*
+    epoch   7  train CVaR 2.8338  valid 1.9112  threshold 2.7057  (42s)
+    epoch   8  train CVaR 2.8350  valid 1.9115  threshold 2.7001  (49s)
+    epoch   9  train CVaR 2.8355  valid 1.9143  threshold 2.6981  (55s)
+    epoch  10  train CVaR 2.8355  valid 1.9132  threshold 2.7012  (61s)
+    epoch  11  train CVaR 2.8339  valid 1.9115  threshold 2.7035  (67s)
+    epoch  12  train CVaR 2.8340  valid 1.9115  threshold 2.7033  (73s)
+    epoch  13  train CVaR 2.8344  valid 1.9131  threshold 2.7013  (79s)
+    epoch  14  train CVaR 2.8344  valid 1.9129  threshold 2.7015  (85s)
+    epoch  15  train CVaR 2.8345  valid 1.9130  threshold 2.7014  (91s)
+    epoch  16  train CVaR 2.8350  valid 1.9133  threshold 2.7013  (97s)
+    epoch  17  train CVaR 2.8350  valid 1.9136  threshold 2.7011  (103s)
+    epoch  18  train CVaR 2.8350  valid 1.9132  threshold 2.7013  (109s)
+    epoch  19  train CVaR 2.8335  valid 1.9166  threshold 2.6919  (115s)
+    epoch  20  train CVaR 2.8357  valid 1.9185  threshold 2.6902  (121s)
+  [wrds_2022] training deep agent (RNNFNN, CVaR)
+    epoch   1  train CVaR 13.2751  valid 9.2356  threshold 0.0000  (25s)  *saved*
+    epoch   2  train CVaR 10.0070  valid 6.5568  threshold 0.0002  (50s)  *saved*
+    epoch   3  train CVaR 5.8680  valid 3.1444  threshold 0.0000  (74s)  *saved*
+    epoch   4  train CVaR 3.0559  valid 1.8524  threshold 0.0008  (99s)  *saved*
+    epoch   5  train CVaR 1.8814  valid 1.4136  threshold 0.0044  (123s)  *saved*
+    epoch   6  train CVaR 1.7404  valid 1.2984  threshold 0.0206  (148s)  *saved*
+    epoch   7  train CVaR 1.6619  valid 1.3461  threshold 0.0189  (173s)
+    epoch   8  train CVaR 1.6524  valid 1.2108  threshold 0.0304  (197s)  *saved*
+    epoch   9  train CVaR 2.6480  valid 1.3945  threshold 0.0286  (222s)
+    epoch  10  train CVaR 1.8383  valid 1.2765  threshold 0.0284  (248s)
+    epoch  11  train CVaR 1.6645  valid 1.2788  threshold 0.0292  (273s)
+    epoch  12  train CVaR 3.0112  valid 4.3850  threshold 0.0269  (297s)
+    epoch  13  train CVaR 6.6771  valid 3.4564  threshold 0.0222  (321s)
+    epoch  14  train CVaR 3.5081  valid 1.8489  threshold 0.0222  (346s)
+    epoch  15  train CVaR 2.4011  valid 1.7450  threshold 0.0222  (370s)
+    epoch  16  train CVaR 2.1843  valid 1.5962  threshold 0.0222  (395s)
+    epoch  17  train CVaR 2.0190  valid 1.5074  threshold 0.0222  (419s)
+    epoch  18  train CVaR 1.8893  valid 1.4148  threshold 0.0222  (444s)
+    epoch  19  train CVaR 1.7883  valid 1.3533  threshold 0.0222  (468s)
+    epoch  20  train CVaR 1.7191  valid 1.3223  threshold 0.0222  (493s)
+  [wrds_2022] straddle_with_call84: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0})
+  [original] straddle_with_call84: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0})
+                              problem  simulator              strategy  straddles  Avg P&L     MSE  CVaR95  Avg cost
+0   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Delta (daily)        604  -0.0084  1.5788  2.8215    0.2118
+1   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022        Delta no-trade        604  -0.0060  1.5842  2.8212    0.2103
+2   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Deep RL agent        604  -0.1269  0.8384  2.0835    0.2246
+3   HO_C63ATM1_P63ATM1__HI_underlying   original         Delta (daily)        604  -0.0084  1.5788  2.8215    0.2118
+4   HO_C63ATM1_P63ATM1__HI_underlying   original        Delta no-trade        604  -0.0052  1.5852  2.8223    0.2101
+5   HO_C63ATM1_P63ATM1__HI_underlying   original         Deep RL agent        604  -0.2065  0.9120  2.3636    0.2321
+6       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022   Delta-gamma (daily)        604  -1.0374  1.4267  2.4933    0.8855
+7       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Delta-gamma no-trade        604  -0.7316  0.7559  1.6251    0.5463
+8       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022         Deep RL agent        604  -0.4421  0.3487  1.1696    0.4375
+9       HO_C63ATM1_P63ATM1__HI_C84ATM   original   Delta-gamma (daily)        604  -1.0374  1.4267  2.4933    0.8855
+10      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Delta-gamma no-trade        604  -0.7320  0.7569  1.6251    0.5463
+11      HO_C63ATM1_P63ATM1__HI_C84ATM   original         Deep RL agent        604  -0.4572  0.3529  1.1527    0.4549
+                              problem  simulator              strategy criterion   value  CI low  CI high                    vs  diff CI low  diff CI high
+0   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Delta (daily)       MSE  1.5788  0.9749   2.2867        Delta no-trade      -0.0109       -0.0007
+1   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022        Delta no-trade       MSE  1.5842  0.9776   2.2953        Delta no-trade          NaN           NaN
+2   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Deep RL agent       MSE  0.8384  0.5194   1.2352        Delta no-trade      -1.3773       -0.2533
+3   HO_C63ATM1_P63ATM1__HI_underlying   original         Delta (daily)       MSE  1.5788  0.9749   2.2867        Delta no-trade      -0.0133       -0.0003
+4   HO_C63ATM1_P63ATM1__HI_underlying   original        Delta no-trade       MSE  1.5852  0.9783   2.2968        Delta no-trade          NaN           NaN
+5   HO_C63ATM1_P63ATM1__HI_underlying   original         Deep RL agent       MSE  0.9120  0.5028   1.4380        Delta no-trade      -1.3793       -0.0843
+6       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022   Delta-gamma (daily)    CVaR95  2.4933  2.0976   2.8175  Delta-gamma no-trade       0.5195        1.1368
+7       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Delta-gamma no-trade    CVaR95  1.6251  1.4955   1.7482  Delta-gamma no-trade          NaN           NaN
+8       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022         Deep RL agent    CVaR95  1.1696  0.9111   1.3415  Delta-gamma no-trade      -0.7437       -0.2409
+9       HO_C63ATM1_P63ATM1__HI_C84ATM   original   Delta-gamma (daily)    CVaR95  2.4933  2.0976   2.8175  Delta-gamma no-trade       0.5195        1.1368
+10      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Delta-gamma no-trade    CVaR95  1.6251  1.4962   1.7482  Delta-gamma no-trade          NaN           NaN
+11      HO_C63ATM1_P63ATM1__HI_C84ATM   original         Deep RL agent    CVaR95  1.1527  0.8908   1.3339  Delta-gamma no-trade      -0.7763       -0.2356
+exit 0

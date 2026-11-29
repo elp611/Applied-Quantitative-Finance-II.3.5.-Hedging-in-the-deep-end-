@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+pyyaml>=6.0
+torch>=2.1
+numba>=0.59          # JIVR estimation (fast variance recursions)
+statsmodels>=0.14    # residual checks in run_diagnostics.py (Ljung-Box)
+pyarrow>=14          # Parquet quote caches (backtest, stronger prior, SMI option file)
+# only needed to rebuild the WRDS data
+psycopg2-binary>=2.9

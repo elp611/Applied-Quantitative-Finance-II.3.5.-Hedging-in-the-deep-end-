@@ -1,0 +1,71 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43_0e5e692c3b.npz (original)
+  [original] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  using existing simulation jivr_paths_63d_50000paths_seed43_a53e765e76.npz (wrds)
+  [wrds] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  using existing simulation jivr_paths_63d_50000paths_seed43_68b9541710.npz (wrds_2022)
+  [wrds_2022] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+data_version  option cost %  threshold  CVaR95 valid  CVaR95 test  CVaR95 backtest 2023-25
+    original            0.5       0.00        2.4713       2.3898                   1.7853
+    original            0.5       0.25        2.3670       2.2672                   1.6478
+    original            0.5       0.50        2.2510       2.1424                   1.5094
+    original            0.5       1.00        2.0564       1.9286                   1.4127
+    original            0.5       1.50        1.8764       1.8238                   1.2241
+    original            0.5       2.00        1.7759       1.7660                   1.2743
+    original            0.5       2.50        1.6597       1.6724                   1.2240
+    original            0.5       2.70        1.6881       1.6904                   1.2284
+    original            0.5       3.00        1.6571       1.6960                   1.2192
+    original            0.5       3.10        1.6483       1.6953                   1.2507
+    original            0.5       3.20        1.6442       1.6884                   2.4687
+    original            0.5       3.25        1.6381       1.8143                   3.8966
+    original            0.5       3.30        1.6402       2.2841                   5.0452
+    original            0.5       3.35        1.6606       2.7409                   5.3250
+    original            0.5       3.40        1.6764       3.0769                   5.9844
+    original            0.5       3.50        1.8743       4.4882                   7.2632
+    original            0.5       4.00        7.7690      10.7462                   8.6874
+    original            0.5       5.00        9.1272      11.6239                   8.6992
+    original            0.5       7.50        9.2564      11.7851                   8.6992
+    original            0.5      10.00        9.2564      11.7851                   8.6992
+        wrds            0.5       0.00        2.8119       2.8543                      NaN
+        wrds            0.5       0.25        2.6705       2.7264                      NaN
+        wrds            0.5       0.50        2.5163       2.5949                      NaN
+        wrds            0.5       1.00        2.2859       2.3424                      NaN
+        wrds            0.5       1.50        2.1252       2.1392                      NaN
+        wrds            0.5       2.00        2.0610       2.0557                      NaN
+        wrds            0.5       2.50        1.9123       1.9294                      NaN
+        wrds            0.5       2.70        1.8590       1.8618                      NaN
+        wrds            0.5       3.00        1.8813       1.8390                      NaN
+        wrds            0.5       3.10        1.8756       1.8375                      NaN
+        wrds            0.5       3.20        1.8560       1.8347                      NaN
+        wrds            0.5       3.25        1.9654       1.8339                      NaN
+        wrds            0.5       3.30        2.5309       1.8510                      NaN
+        wrds            0.5       3.35        3.0103       1.8581                      NaN
+        wrds            0.5       3.40        3.3287       1.8862                      NaN
+        wrds            0.5       3.50        4.5996       2.9616                      NaN
+        wrds            0.5       4.00       10.7939      10.3299                      NaN
+        wrds            0.5       5.00       11.7442      11.6247                      NaN
+        wrds            0.5       7.50       12.0319      11.7528                      NaN
+        wrds            0.5      10.00       11.9793      11.7362                      NaN
+   wrds_2022            0.5       0.00        2.3179       3.1908                   1.7853
+   wrds_2022            0.5       0.25        2.2251       3.0528                   1.6478
+   wrds_2022            0.5       0.50        2.1206       2.9115                   1.5094
+   wrds_2022            0.5       1.00        1.9260       2.6382                   1.4127
+   wrds_2022            0.5       1.50        1.7735       2.4350                   1.2241
+   wrds_2022            0.5       2.00        1.7137       2.2787                   1.2743
+   wrds_2022            0.5       2.50        1.5760       2.0842                   1.2240
+   wrds_2022            0.5       2.70        1.5472       2.1131                   1.2284
+   wrds_2022            0.5       3.00        1.5182       2.0845                   1.2192
+   wrds_2022            0.5       3.10        1.5157       2.0781                   1.2507
+   wrds_2022            0.5       3.20        1.5060       2.0756                   2.4687
+   wrds_2022            0.5       3.25        1.5015       2.7362                   3.8966
+   wrds_2022            0.5       3.30        1.4950       3.7301                   5.0452
+   wrds_2022            0.5       3.35        1.5347       4.0839                   5.3250
+   wrds_2022            0.5       3.40        1.6055       4.4939                   5.9844
+   wrds_2022            0.5       3.50        2.0913       6.0483                   7.2632
+   wrds_2022            0.5       4.00        8.7850      13.3856                   8.6874
+   wrds_2022            0.5       5.00        9.8718      14.1400                   8.6992
+   wrds_2022            0.5       7.50        9.9754      14.3035                   8.6992
+   wrds_2022            0.5      10.00        9.9740      14.3035                   8.6992
+data_version  median    p5   p95   min   max  backtest median  backtest p5  backtest min  backtest share below 3.3
+    original   3.614 3.483 3.679 3.307 3.707            3.524        3.166          3.11                     0.267
+        wrds   3.581 3.400 3.702 3.180 3.736              NaN          NaN           NaN                       NaN
+   wrds_2022   3.624 3.467 3.703 3.305 3.736            3.524        3.166          3.11                     0.267

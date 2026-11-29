@@ -1,0 +1,66 @@
+Training on simulator 'original' - straddle_with_call84__tcO0.5
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (original)
+  [original] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  [original] training Delta-gamma no-trade threshold
+    epoch   1  train CVaR 1.9893  valid 1.6891  threshold 2.6976  (2s)  *saved*
+    epoch   2  train CVaR 1.9892  valid 1.6891  threshold 2.6978  (4s)
+    epoch   3  train CVaR 1.9892  valid 1.6891  threshold 2.6977  (6s)
+    epoch   4  train CVaR 1.9892  valid 1.6890  threshold 2.6971  (8s)  *saved*
+    epoch   5  train CVaR 1.9893  valid 1.6890  threshold 2.6963  (10s)  *saved*
+    epoch   6  train CVaR 1.9894  valid 1.6899  threshold 2.6955  (12s)
+    epoch   7  train CVaR 1.9896  valid 1.6900  threshold 2.6962  (14s)
+    epoch   8  train CVaR 1.9894  valid 1.6899  threshold 2.6958  (16s)
+    epoch   9  train CVaR 1.9895  valid 1.6890  threshold 2.6947  (18s)
+    epoch  10  train CVaR 1.9895  valid 1.6890  threshold 2.6931  (20s)  *saved*
+    epoch  11  train CVaR 1.9891  valid 1.6890  threshold 2.6931  (22s)
+    epoch  12  train CVaR 1.9900  valid 1.6891  threshold 2.6855  (24s)
+    epoch  13  train CVaR 1.9903  valid 1.6896  threshold 2.6844  (26s)
+    epoch  14  train CVaR 1.9902  valid 1.6894  threshold 2.6849  (28s)
+    epoch  15  train CVaR 1.9902  valid 1.6894  threshold 2.6849  (30s)
+    epoch  16  train CVaR 1.9899  valid 1.6897  threshold 2.6875  (33s)
+    epoch  17  train CVaR 1.9900  valid 1.6896  threshold 2.6879  (35s)
+    epoch  18  train CVaR 1.9900  valid 1.6897  threshold 2.6876  (37s)
+    epoch  19  train CVaR 1.9900  valid 1.6897  threshold 2.6876  (39s)
+    epoch  20  train CVaR 1.9900  valid 1.6897  threshold 2.6877  (41s)
+  [original] training Deep RL agent (RNNFNN, CVaR)
+    epoch   1  train CVaR 13.4149  valid 8.5613  threshold 0.0000  (10s)  *saved*
+    epoch   2  train CVaR 9.6709  valid 6.1069  threshold 0.0000  (20s)  *saved*
+    epoch   3  train CVaR 5.4475  valid 2.6184  threshold 0.0002  (29s)  *saved*
+    epoch   4  train CVaR 2.5617  valid 1.3483  threshold 0.0008  (40s)  *saved*
+    epoch   5  train CVaR 1.4396  valid 1.2206  threshold 0.0026  (52s)  *saved*
+    epoch   6  train CVaR 1.2929  valid 1.0296  threshold 0.0058  (64s)  *saved*
+    epoch   7  train CVaR 1.2213  valid 0.9953  threshold 0.0077  (77s)  *saved*
+    epoch   8  train CVaR 1.1887  valid 0.9764  threshold 0.0160  (89s)  *saved*
+    epoch   9  train CVaR 1.1573  valid 0.9796  threshold 0.0191  (102s)
+    epoch  10  train CVaR 1.1398  valid 0.9715  threshold 0.0164  (114s)  *saved*
+    epoch  11  train CVaR 1.1245  valid 0.9472  threshold 0.0164  (126s)  *saved*
+    epoch  12  train CVaR 1.1188  valid 0.9835  threshold 0.0192  (139s)
+    epoch  13  train CVaR 1.0885  valid 0.9497  threshold 0.0245  (152s)
+    epoch  14  train CVaR 1.0967  valid 0.9693  threshold 0.0208  (164s)
+    epoch  15  train CVaR 1.1118  valid 0.9578  threshold 0.0240  (177s)
+    epoch  16  train CVaR 1.0827  valid 1.0004  threshold 0.0216  (191s)
+    epoch  17  train CVaR 1.0843  valid 0.9176  threshold 0.0230  (204s)  *saved*
+    epoch  18  train CVaR 1.0862  valid 0.9660  threshold 0.0207  (216s)
+    epoch  19  train CVaR 1.7428  valid 3.4065  threshold 0.0407  (229s)
+    epoch  20  train CVaR 3.6614  valid 1.7135  threshold 0.0497  (241s)
+  [original] training Deep RL agent (no IV) (RNNFNN, CVaR)
+    epoch   1  train CVaR 12.8172  valid 8.5593  threshold 0.0000  (12s)  *saved*
+    epoch   2  train CVaR 9.1846  valid 5.4464  threshold 0.0014  (24s)  *saved*
+    epoch   3  train CVaR 5.0410  valid 2.7265  threshold 0.0034  (37s)  *saved*
+    epoch   4  train CVaR 2.8590  valid 1.5974  threshold 0.0131  (49s)  *saved*
+    epoch   5  train CVaR 1.6349  valid 1.0978  threshold 0.0104  (62s)  *saved*
+    epoch   6  train CVaR 1.2760  valid 1.0355  threshold 0.0142  (75s)  *saved*
+    epoch   7  train CVaR 1.2237  valid 0.9921  threshold 0.0166  (87s)  *saved*
+    epoch   8  train CVaR 1.1789  valid 1.0286  threshold 0.0157  (100s)
+    epoch   9  train CVaR 1.1831  valid 0.9717  threshold 0.0180  (113s)  *saved*
+    epoch  10  train CVaR 1.1566  valid 0.9878  threshold 0.0089  (126s)
+    epoch  11  train CVaR 1.1370  valid 0.9633  threshold 0.0086  (138s)  *saved*
+    epoch  12  train CVaR 1.1378  valid 1.0130  threshold 0.0088  (151s)
+    epoch  13  train CVaR 1.1144  valid 0.9541  threshold 0.0092  (164s)  *saved*
+    epoch  14  train CVaR 1.1049  valid 0.9472  threshold 0.0098  (178s)  *saved*
+    epoch  15  train CVaR 1.0889  valid 0.9652  threshold 0.0105  (192s)
+    epoch  16  train CVaR 1.1157  valid 1.0145  threshold 0.0110  (205s)
+    epoch  17  train CVaR 1.1243  valid 0.9895  threshold 0.0119  (218s)
+    epoch  18  train CVaR 1.0748  valid 0.9664  threshold 0.0127  (231s)
+    epoch  19  train CVaR 1.0671  valid 0.9691  threshold 0.0136  (243s)
+    epoch  20  train CVaR 1.0503  valid 0.9211  threshold 0.0148  (255s)  *saved*

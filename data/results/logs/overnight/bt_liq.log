@@ -1,0 +1,108 @@
+1) Historical contracts
+  604 straddles, inception 2023-01-03 -> 2025-05-30; skipped days: None
+  [wrds_2022] straddle_underlying_only: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0}); stale quote-days: straddle legs 0.00%, hedge call 0.00%
+  [original] straddle_underlying_only: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0}); stale quote-days: straddle legs 0.00%, hedge call 0.00%
+  [wrds_2022] straddle_with_call84: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0}); stale quote-days: straddle legs 0.00%, hedge call 0.00%
+  [original] straddle_with_call84: 604 straddles in the backtest (dropped: {'missing straddle quotes': 0, 'missing call quotes': 0}); stale quote-days: straddle legs 0.00%, hedge call 0.00%
+                              problem  simulator               strategy  straddles  Avg P&L     MSE  CVaR95  Avg cost
+0   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Delta (daily)        604  -0.0527  1.5761  2.8787    0.2558
+1   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Delta no-trade        604  -0.0331  1.5514  2.7929    0.2407
+2   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Deep RL agent        604  -0.2862  0.9267  2.2694    0.2692
+3   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)        604  -0.4004  1.1571  2.5561    0.2742
+4   HO_C63ATM1_P63ATM1__HI_underlying   original          Delta (daily)        604  -0.0527  1.5761  2.8787    0.2558
+5   HO_C63ATM1_P63ATM1__HI_underlying   original         Delta no-trade        604  -0.0526  1.5763  2.8792    0.2557
+6   HO_C63ATM1_P63ATM1__HI_underlying   original          Deep RL agent        604  -0.3344  1.0650  2.4644    0.2750
+7   HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)        604  -0.3139  1.2018  2.5554    0.2796
+8       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022    Delta-gamma (daily)        604  -1.0804  1.5267  2.6053    0.9282
+9       HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022   Delta-gamma no-trade        604  -0.7832  0.8301  1.6938    0.5976
+10      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022          Deep RL agent        604  -0.4401  0.3319  1.2453    0.4768
+11      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)        604  -0.4575  0.3458  1.1624    0.4942
+12      HO_C63ATM1_P63ATM1__HI_C84ATM   original    Delta-gamma (daily)        604  -1.0804  1.5267  2.6053    0.9282
+13      HO_C63ATM1_P63ATM1__HI_C84ATM   original   Delta-gamma no-trade        604  -0.7832  0.8301  1.6938    0.5976
+14      HO_C63ATM1_P63ATM1__HI_C84ATM   original          Deep RL agent        604  -0.4170  0.2893  1.1065    0.4855
+15      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)        604  -0.3981  0.3160  1.2695    0.4728
+                              problem  simulator               strategy criterion  block   value  CI low  CI high                    vs  diff CI low  diff CI high
+0   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Delta (daily)       MSE     21  1.5761  0.9645   2.3068        Delta no-trade      -0.0525        0.1185
+1   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Delta (daily)       MSE     63  1.5761  0.6961   2.5688        Delta no-trade      -0.0719        0.1530
+2   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Delta (daily)       MSE    126  1.5761  0.6650   2.6067        Delta no-trade      -0.0647        0.1603
+3   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Delta no-trade       MSE     21  1.5514  0.9580   2.2513        Delta no-trade          NaN           NaN
+4   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Delta no-trade       MSE     63  1.5514  0.7088   2.4824        Delta no-trade          NaN           NaN
+5   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022         Delta no-trade       MSE    126  1.5514  0.6905   2.4861        Delta no-trade          NaN           NaN
+6   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Deep RL agent       MSE     21  0.9267  0.5628   1.4053        Delta no-trade      -1.2059       -0.1409
+7   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Deep RL agent       MSE     63  0.9267  0.5184   1.5467        Delta no-trade      -1.4974        0.1060
+8   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Deep RL agent       MSE    126  0.9267  0.5620   1.4738        Delta no-trade      -1.5786        0.2240
+9   HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE     21  1.1571  0.6875   1.7462        Delta no-trade      -0.9367        0.1191
+10  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE     63  1.1571  0.6325   1.9120        Delta no-trade      -1.2338        0.3609
+11  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE    126  1.1571  0.6694   1.8116        Delta no-trade      -1.3896        0.5359
+12  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Deep RL agent       MSE     21  0.9267  0.5628   1.4053         Delta (daily)      -1.3003       -0.1245
+13  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Deep RL agent       MSE     63  0.9267  0.5184   1.5467         Delta (daily)      -1.6167        0.1366
+14  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022          Deep RL agent       MSE    126  0.9267  0.5620   1.4738         Delta (daily)      -1.6842        0.2645
+15  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE     21  1.1571  0.6875   1.7462         Delta (daily)      -1.0140        0.1334
+16  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE     63  1.1571  0.6325   1.9120         Delta (daily)      -1.3353        0.3962
+17  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE    126  1.1571  0.6694   1.8116         Delta (daily)      -1.4864        0.5791
+18  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE     21  1.1571  0.6875   1.7462         Deep RL agent       0.0943        0.3944
+19  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE     63  1.1571  0.6325   1.9120         Deep RL agent       0.0664        0.4137
+20  HO_C63ATM1_P63ATM1__HI_underlying  wrds_2022  Deep RL agent (no IV)       MSE    126  1.1571  0.6694   1.8116         Deep RL agent       0.0595        0.3803
+21  HO_C63ATM1_P63ATM1__HI_underlying   original          Delta (daily)       MSE     21  1.5761  0.9645   2.3068        Delta no-trade      -0.0005        0.0002
+22  HO_C63ATM1_P63ATM1__HI_underlying   original          Delta (daily)       MSE     63  1.5761  0.6961   2.5688        Delta no-trade      -0.0005        0.0001
+23  HO_C63ATM1_P63ATM1__HI_underlying   original          Delta (daily)       MSE    126  1.5761  0.6650   2.6067        Delta no-trade      -0.0006        0.0002
+24  HO_C63ATM1_P63ATM1__HI_underlying   original         Delta no-trade       MSE     21  1.5763  0.9645   2.3071        Delta no-trade          NaN           NaN
+25  HO_C63ATM1_P63ATM1__HI_underlying   original         Delta no-trade       MSE     63  1.5763  0.6961   2.5693        Delta no-trade          NaN           NaN
+26  HO_C63ATM1_P63ATM1__HI_underlying   original         Delta no-trade       MSE    126  1.5763  0.6648   2.6071        Delta no-trade          NaN           NaN
+27  HO_C63ATM1_P63ATM1__HI_underlying   original          Deep RL agent       MSE     21  1.0650  0.6188   1.6287        Delta no-trade      -1.1610        0.0570
+28  HO_C63ATM1_P63ATM1__HI_underlying   original          Deep RL agent       MSE     63  1.0650  0.5699   1.8310        Delta no-trade      -1.4957        0.3030
+29  HO_C63ATM1_P63ATM1__HI_underlying   original          Deep RL agent       MSE    126  1.0650  0.6109   1.7325        Delta no-trade      -1.6140        0.4724
+30  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE     21  1.2018  0.7190   1.8036        Delta no-trade      -0.8724        0.0906
+31  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE     63  1.2018  0.6554   1.9424        Delta no-trade      -1.1078        0.2741
+32  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE    126  1.2018  0.6810   1.7895        Delta no-trade      -1.2379        0.4154
+33  HO_C63ATM1_P63ATM1__HI_underlying   original          Deep RL agent       MSE     21  1.0650  0.6188   1.6287         Delta (daily)      -1.1606        0.0570
+34  HO_C63ATM1_P63ATM1__HI_underlying   original          Deep RL agent       MSE     63  1.0650  0.5699   1.8310         Delta (daily)      -1.4953        0.3030
+35  HO_C63ATM1_P63ATM1__HI_underlying   original          Deep RL agent       MSE    126  1.0650  0.6109   1.7325         Delta (daily)      -1.6135        0.4723
+36  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE     21  1.2018  0.7190   1.8036         Delta (daily)      -0.8722        0.0904
+37  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE     63  1.2018  0.6554   1.9424         Delta (daily)      -1.1073        0.2741
+38  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE    126  1.2018  0.6810   1.7895         Delta (daily)      -1.2374        0.4153
+39  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE     21  1.2018  0.7190   1.8036         Deep RL agent      -0.0100        0.3338
+40  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE     63  1.2018  0.6554   1.9424         Deep RL agent      -0.0587        0.4147
+41  HO_C63ATM1_P63ATM1__HI_underlying   original  Deep RL agent (no IV)       MSE    126  1.2018  0.6810   1.7895         Deep RL agent      -0.0721        0.4391
+42      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022    Delta-gamma (daily)    CVaR95     21  2.6053  2.1850   2.9617  Delta-gamma no-trade       0.5503        1.1990
+43      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022    Delta-gamma (daily)    CVaR95     63  2.6053  2.2105   2.9392  Delta-gamma no-trade       0.5843        1.1903
+44      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022    Delta-gamma (daily)    CVaR95    126  2.6053  2.2651   2.9055  Delta-gamma no-trade       0.6660        1.1354
+45      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022   Delta-gamma no-trade    CVaR95     21  1.6938  1.5406   1.8519  Delta-gamma no-trade          NaN           NaN
+46      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022   Delta-gamma no-trade    CVaR95     63  1.6938  1.5120   1.8608  Delta-gamma no-trade          NaN           NaN
+47      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022   Delta-gamma no-trade    CVaR95    126  1.6938  1.4311   1.8762  Delta-gamma no-trade          NaN           NaN
+48      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022          Deep RL agent    CVaR95     21  1.2453  0.9087   1.4804  Delta-gamma no-trade      -0.8279       -0.1741
+49      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022          Deep RL agent    CVaR95     63  1.2453  0.8793   1.4784  Delta-gamma no-trade      -0.8428       -0.1423
+50      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022          Deep RL agent    CVaR95    126  1.2453  0.9142   1.4767  Delta-gamma no-trade      -0.8737       -0.0755
+51      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95     21  1.1624  0.8918   1.3286  Delta-gamma no-trade      -0.8616       -0.3113
+52      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95     63  1.1624  0.8601   1.3213  Delta-gamma no-trade      -0.9029       -0.2719
+53      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95    126  1.1624  0.8467   1.3090  Delta-gamma no-trade      -0.9884       -0.1777
+54      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022          Deep RL agent    CVaR95     21  1.2453  0.9087   1.4804   Delta-gamma (daily)      -1.8707       -0.8549
+55      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022          Deep RL agent    CVaR95     63  1.2453  0.8793   1.4784   Delta-gamma (daily)      -1.8697       -0.8857
+56      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022          Deep RL agent    CVaR95    126  1.2453  0.9142   1.4767   Delta-gamma (daily)      -1.8832       -0.9107
+57      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95     21  1.1624  0.8918   1.3286   Delta-gamma (daily)      -1.9111       -0.9806
+58      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95     63  1.1624  0.8601   1.3213   Delta-gamma (daily)      -1.9275       -0.9877
+59      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95    126  1.1624  0.8467   1.3090   Delta-gamma (daily)      -1.9788       -1.0366
+60      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95     21  1.1624  0.8918   1.3286         Deep RL agent      -0.1696        0.0258
+61      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95     63  1.1624  0.8601   1.3213         Deep RL agent      -0.1718        0.0333
+62      HO_C63ATM1_P63ATM1__HI_C84ATM  wrds_2022  Deep RL agent (no IV)    CVaR95    126  1.1624  0.8467   1.3090         Deep RL agent      -0.1709        0.0265
+63      HO_C63ATM1_P63ATM1__HI_C84ATM   original    Delta-gamma (daily)    CVaR95     21  2.6053  2.1850   2.9617  Delta-gamma no-trade       0.5503        1.1990
+64      HO_C63ATM1_P63ATM1__HI_C84ATM   original    Delta-gamma (daily)    CVaR95     63  2.6053  2.2105   2.9392  Delta-gamma no-trade       0.5843        1.1903
+65      HO_C63ATM1_P63ATM1__HI_C84ATM   original    Delta-gamma (daily)    CVaR95    126  2.6053  2.2651   2.9055  Delta-gamma no-trade       0.6660        1.1354
+66      HO_C63ATM1_P63ATM1__HI_C84ATM   original   Delta-gamma no-trade    CVaR95     21  1.6938  1.5406   1.8519  Delta-gamma no-trade          NaN           NaN
+67      HO_C63ATM1_P63ATM1__HI_C84ATM   original   Delta-gamma no-trade    CVaR95     63  1.6938  1.5120   1.8608  Delta-gamma no-trade          NaN           NaN
+68      HO_C63ATM1_P63ATM1__HI_C84ATM   original   Delta-gamma no-trade    CVaR95    126  1.6938  1.4311   1.8762  Delta-gamma no-trade          NaN           NaN
+69      HO_C63ATM1_P63ATM1__HI_C84ATM   original          Deep RL agent    CVaR95     21  1.1065  0.8480   1.2497  Delta-gamma no-trade      -0.8994       -0.3821
+70      HO_C63ATM1_P63ATM1__HI_C84ATM   original          Deep RL agent    CVaR95     63  1.1065  0.8165   1.2385  Delta-gamma no-trade      -0.9386       -0.3438
+71      HO_C63ATM1_P63ATM1__HI_C84ATM   original          Deep RL agent    CVaR95    126  1.1065  0.8121   1.2173  Delta-gamma no-trade      -1.0160       -0.2422
+72      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95     21  1.2695  0.9317   1.5341  Delta-gamma no-trade      -0.8320       -0.1193
+73      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95     63  1.2695  0.8908   1.5347  Delta-gamma no-trade      -0.8655       -0.0913
+74      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95    126  1.2695  0.8730   1.5347  Delta-gamma no-trade      -0.9601       -0.0240
+75      HO_C63ATM1_P63ATM1__HI_C84ATM   original          Deep RL agent    CVaR95     21  1.1065  0.8480   1.2497   Delta-gamma (daily)      -1.9578       -1.0449
+76      HO_C63ATM1_P63ATM1__HI_C84ATM   original          Deep RL agent    CVaR95     63  1.1065  0.8165   1.2385   Delta-gamma (daily)      -1.9656       -1.0642
+77      HO_C63ATM1_P63ATM1__HI_C84ATM   original          Deep RL agent    CVaR95    126  1.1065  0.8121   1.2173   Delta-gamma (daily)      -1.9991       -1.0935
+78      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95     21  1.2695  0.9317   1.5341   Delta-gamma (daily)      -1.8629       -0.8132
+79      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95     63  1.2695  0.8908   1.5347   Delta-gamma (daily)      -1.8856       -0.8347
+80      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95    126  1.2695  0.8730   1.5347   Delta-gamma (daily)      -1.9485       -0.8640
+81      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95     21  1.2695  0.9317   1.5341         Deep RL agent      -0.0168        0.3290
+82      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95     63  1.2695  0.8908   1.5347         Deep RL agent      -0.0171        0.3323
+83      HO_C63ATM1_P63ATM1__HI_C84ATM   original  Deep RL agent (no IV)    CVaR95    126  1.2695  0.8730   1.5347         Deep RL agent      -0.0133        0.3410

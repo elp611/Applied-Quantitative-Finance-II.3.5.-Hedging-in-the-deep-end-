@@ -1,0 +1,38 @@
+# ---------------------------------------------------------------------------
+# We configure the Deep RL hedging agent (see Section 4.3 "Neural network settings", p. 14, in Francois et al. 2025):
+# where there is a short ATM straddle (63 days) hedged with the underlying only, MSE is the objective
+# ---------------------------------------------------------------------------
+agent:
+
+    # We define the hedged portfolio
+    hedged_options_maturities : [63, 63]     # maturities of the options we are short
+    hedged_option_types : [False, True]      # option type {Call: False, Put: True}
+    hedged_moneyness : ["ATM", "ATM"]        # {"ATM", "OTM", "ITM"}
+    hedged_positions : [1, 1]                # number of options of each type
+
+    # We define the hedging instruments (since the underlying and the bank account are always available we can set the lists to empty)
+    hedging_instruments_maturity : []        # maturities (days) of the hedging options
+    hedging_option_types : []                # {Call: False, Put: True}
+    hedging_option_moneyness : []            # {"ATM", "OTM", "ITM"}
+
+    # We define the neural network
+    network: "RNNFNN"          # two special LSTM cells with state resetting to zero every day, so no memory across dates. It is followed by two dense layers
+    batch_size: 1000
+    nbs_units: 56              # neurons per layer / cell
+    loss_type: "MSE"           # {"CVaR", "MSE", "SMSE"}
+    riskaversion: 0.95         # CVaR confidence level (only used with CVaR)
+    lr: 0.0005                 # Adam learning rate
+    dropout_par: 0.5           # dropout probability of the dense layers
+    apply_dropout: false       # the paper (Section 4.3) states that dropout p = 0.5 is used, but the original TF1 code never
+                               # activates it (it was verified by running their graph: the
+                               # Keras learning phase stays at "inference"), so we keep it off to reproduce their policies.
+                               # Training curves show no overfitting. With dropout on (pipeline/run_seeds.py --dropout) the
+                               # stock-plus-call policies abandon the hedge call and fall behind the delta-gamma benchmark.
+    epochs: 20                 # the original code uses 50  
+
+    # This is the No-trade region learned by the agent and used as in the paper's smooth rebalancing decision approach (see NoTradeRegion in hedging_engine.py)
+    sharpness: 1000.0          # steepness of the sigmoid used as a smooth indicator
+    agent_initial_threshold: 0.001   # starting value of the agent's learned rebalancing threshold
+    threshold_selection: "grid"  # benchmark no-trade threshold: "grid" = chosen on a refined validation grid with the
+                                 # deployed (sharp) rule and frozen before testing; "gradient" = Adam on the smooth rule
+                                 # (original procedure; with sharpness 1000 the threshold barely moves from its start)

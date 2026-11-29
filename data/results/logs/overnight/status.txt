@@ -1,0 +1,79 @@
+01:54:28 PHASE 1 (training) begins
+01:54:28 START comparison_and_ablation_wrds
+01:54:28 START seeds_call2_base
+01:54:28 START seeds_call05_base
+01:54:28 START seeds_call2_std
+02:34:56 END   comparison_and_ablation_wrds (exit 0)
+02:34:56 START seeds_call05_std
+02:48:36 END   seeds_call05_base (exit 0)
+02:48:36 START seeds_call2_drop
+02:49:08 END   seeds_call2_base (exit 0)
+02:49:08 START seeds_call05_drop
+03:02:40 END   seeds_call2_std (exit 0)
+03:02:40 START strong_prior_train_wrds_sp
+03:29:21 END   strong_prior_train_wrds_sp (exit 0)
+03:29:22 START strong_prior_train_wrds_sp_2022
+03:42:34 END   seeds_call05_std (exit 0)
+03:42:34 START train_tcO05_wrds_2022
+03:56:58 END   train_tcO05_wrds_2022 (exit 0)
+03:56:58 START train_tcO05_original
+04:10:53 END   strong_prior_train_wrds_sp_2022 (exit 0)
+04:10:53 START seeds_stock_base
+04:11:27 END   train_tcO05_original (exit 0)
+04:11:27 START seeds_stock_std
+04:24:40 END   seeds_call2_drop (exit 0)
+04:24:40 START seeds_stock_drop
+04:25:51 END   seeds_call05_drop (exit 0)
+04:53:05 END   seeds_stock_base (exit 0)
+05:01:53 END   seeds_stock_std (exit 0)
+05:20:15 END   seeds_stock_drop (exit 0)
+05:20:15 PHASE 1 done
+05:20:15 PHASE 2 (evaluation) begins
+05:20:15 START ablation_original_straddle_underlying_only
+05:20:25 END   ablation_original_straddle_underlying_only (exit 0)
+05:20:25 START ablation_original_straddle_with_call84
+05:20:34 END   ablation_original_straddle_with_call84 (exit 0)
+05:20:34 START ablation_wrds_2022_straddle_underlying_only
+05:20:41 END   ablation_wrds_2022_straddle_underlying_only (exit 0)
+05:20:41 START ablation_wrds_2022_straddle_with_call84
+05:20:50 END   ablation_wrds_2022_straddle_with_call84 (exit 0)
+05:20:50 START ablation_collect
+05:20:53 END   ablation_collect (exit 0)
+05:20:53 START threshold_grid
+05:22:34 END   threshold_grid (exit 0)
+05:22:34 START threshold_grid_tcO05
+05:24:13 END   threshold_grid_tcO05 (exit 0)
+05:24:13 START diagnostics
+05:25:46 END   diagnostics (exit 0)
+05:25:46 START bt_main
+05:25:46 START bt_calendar
+05:27:55 END   bt_main (exit 0)
+05:27:57 END   bt_calendar (exit 0)
+05:27:57 START bt_exante
+05:27:57 START bt_liq
+05:30:07 END   bt_liq (exit 0)
+05:30:07 END   bt_exante (exit 0)
+05:30:07 START bt_atm_tcO05
+05:30:07 START bt_range_tcO2
+05:32:18 END   bt_atm_tcO05 (exit 0)
+05:51:24 END   bt_range_tcO2 (exit 0)
+05:51:24 START bt_range_tcO05
+06:12:33 END   bt_range_tcO05 (exit 0)
+06:12:33 START seeds_benchmarks
+06:35:36 END   seeds_benchmarks (exit 0)
+06:35:36 START seeds_evaluate
+06:59:05 END   seeds_evaluate (exit 0)
+06:59:05 START seeds_std_evaluate
+07:10:58 END   seeds_std_evaluate (exit 0)
+07:10:58 START seeds_drop_evaluate
+07:22:52 END   seeds_drop_evaluate (exit 0)
+07:22:52 START strong_prior_simulated
+07:23:06 END   strong_prior_simulated (exit 0)
+07:23:06 START strong_prior_bt_atm
+07:26:58 END   strong_prior_bt_atm (exit 0)
+07:26:58 START strong_prior_bt_range05
+07:51:56 END   strong_prior_bt_range05 (exit 0)
+07:51:56 START strong_prior_collect
+07:52:01 END   strong_prior_collect (exit 1)
+07:52:01 PHASE 2 done
+07:52:01 ALL DONE

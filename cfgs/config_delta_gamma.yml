@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# This is the configuration for the delta-gamma benchmark with an optimized no-trade region along with the deep agent
+# for the same problem: short ATM straddle with maturity 63 days hedged with the underlying
+# and an 84-day ATM call. The objective is to minimize the CVaR 95% of the terminal hedging error (loss) of the
+# hedged portfolio. The deep agent is trained with the same settings as in the original code.
+# ---------------------------------------------------------------------------
+agent:
+    # For the specifications on each of the following parameters, see the config_agent.yml file
+    # Again we define the hedged portfolio
+    hedged_options_maturities : [63, 63]
+    hedged_option_types : [False, True]
+    hedged_moneyness : ["ATM", "ATM"]
+    hedged_positions : [1, 1]
+
+    # We also define the hedging options
+    hedging_instruments_maturity : [84]
+    hedging_option_types : [False]
+    hedging_option_moneyness : ["ATM"]
+
+    # And the settings shared with the deep agent
+    network: "RNNFNN"
+    batch_size: 1000
+    nbs_units: 56
+    loss_type: "CVaR"
+    riskaversion: 0.95
+    lr: 0.0005
+    dropout_par: 0.5
+    apply_dropout: false       # off as in the original code (see config_agent.yml)
+    epochs: 20
+
+    # likewise, we define the no-trade region as in the aforementioned yaml file. 
+    sharpness: 1000.0
+    agent_initial_threshold: 0.001   # starting threshold of the deep agent
+    initial_threshold: 2.7     # starting threshold of the delta-gamma optimizer (which mimics the original)
+    gamma_floor: 0.001         # lower bound on the hedging option gamma (which is used to avoid huge positions)
+    threshold_selection: "fixed" # benchmark no-trade threshold: "fixed" = initial_threshold (2.7, reference value), frozen;
+                                 # the validation grid is computed and saved only as a diagnostic. Its optimum (~3.3) sits
+                                 # just below the initial hedge trade on simulated paths but above it for 27% of the
+                                 # 2023-2025 straddles, which are then never hedged (backtest CVaR 5.07 instead of 1.63).
+                                 # "grid" = use the validation-grid optimum; "gradient" = Adam on the smooth rule (original)

@@ -1,0 +1,17 @@
+Re-download of six years after fixing the missing-zero-curve bug (bond-market holidays)
+------------------------------------------------------------------------------------
+Command: python src/data/download_spx_jivr_wrds.py  (old file name of src/data/wrds_download.py),
+run on 8 November 2026 after deleting quotes_YYYY.parquet for the years below.
+The console output was not written to a file at the time; the lines below are transcribed from it.
+They replace the corresponding lines of wrds_download_main_run.log (which shows the counts before the fix).
+
+  1997:     49,588 quotes downloaded ->     49,571 with IV over 253 days
+  1998:     54,023 quotes downloaded ->     54,003 with IV over 252 days
+  2002:     48,947 quotes downloaded ->     48,947 with IV over 252 days
+  2003:     48,754 quotes downloaded ->     48,715 with IV over 252 days
+  2004:     53,081 quotes downloaded ->     53,064 with IV over 252 days
+  2007:     90,116 quotes downloaded ->     89,853 with IV over 251 days
+
+How to verify independently: the "with IV" counts equal the number of rows of
+data/interim/spx_cache/quotes_YYYY.parquet (checked by report/verify_claims.py).
+The "downloaded" counts can only be re-checked by running the download query again on WRDS.

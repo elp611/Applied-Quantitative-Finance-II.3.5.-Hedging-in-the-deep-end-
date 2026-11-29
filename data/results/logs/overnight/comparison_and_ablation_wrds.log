@@ -1,0 +1,171 @@
+1) Estimated models
+2) Simulated markets
+  using existing simulation jivr_paths_63d_50000paths_seed43_0e5e692c3b.npz (original)
+  using existing simulation jivr_paths_63d_50000paths_seed43_a53e765e76.npz (wrds)
+3) Hedging experiments
+  using existing simulation jivr_paths_63d_50000paths_seed43_0e5e692c3b.npz (original)
+  [original] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+  [original] selecting Delta no-trade threshold on a validation grid
+    threshold 0.0018  valid MSE 2.2334  (grid optimum 0.0018, valid 2.2334; 63 points)
+  [original] training Deep RL agent (RNNFNN, MSE)
+    epoch   1  train MSE 29.5659  valid 15.2870 (smooth 15.2891)  threshold 0.0000  (12s)  *saved*
+    epoch   2  train MSE 26.5492  valid 12.0925 (smooth 12.0930)  threshold 0.0000  (25s)  *saved*
+    epoch   3  train MSE 14.2049  valid 4.0477 (smooth 4.0477)  threshold 0.0000  (39s)  *saved*
+    epoch   4  train MSE 5.7519  valid 2.2912 (smooth 2.2913)  threshold 0.0000  (52s)  *saved*
+    epoch   5  train MSE 4.0595  valid 1.8315 (smooth 1.8316)  threshold 0.0000  (65s)  *saved*
+    epoch   6  train MSE 3.4938  valid 1.8362 (smooth 1.8363)  threshold 0.0000  (79s)
+    epoch   7  train MSE 3.2959  valid 1.7927 (smooth 1.7928)  threshold 0.0000  (93s)  *saved*
+    epoch   8  train MSE 3.1346  valid 1.7264 (smooth 1.7264)  threshold 0.0000  (106s)  *saved*
+    epoch   9  train MSE 3.0300  valid 1.6952 (smooth 1.6952)  threshold 0.0000  (121s)  *saved*
+    epoch  10  train MSE 2.9516  valid 1.6301 (smooth 1.6302)  threshold 0.0000  (139s)  *saved*
+    epoch  11  train MSE 2.9156  valid 1.6042 (smooth 1.6042)  threshold 0.0000  (157s)  *saved*
+    epoch  12  train MSE 2.8230  valid 1.6146 (smooth 1.6146)  threshold 0.0000  (175s)
+    epoch  13  train MSE 2.7527  valid 1.5964 (smooth 1.5964)  threshold 0.0000  (193s)  *saved*
+    epoch  14  train MSE 2.8283  valid 1.6458 (smooth 1.6459)  threshold 0.0000  (210s)
+    epoch  15  train MSE 2.7362  valid 1.5685 (smooth 1.5685)  threshold 0.0000  (229s)  *saved*
+    epoch  16  train MSE 2.6988  valid 1.7263 (smooth 1.7263)  threshold 0.0000  (247s)
+    epoch  17  train MSE 2.7617  valid 1.5673 (smooth 1.5673)  threshold 0.0000  (264s)  *saved*
+    epoch  18  train MSE 2.6543  valid 1.5996 (smooth 1.5996)  threshold 0.0000  (282s)
+    epoch  19  train MSE 2.6593  valid 1.6305 (smooth 1.6305)  threshold 0.0002  (300s)
+    epoch  20  train MSE 2.6568  valid 1.5456 (smooth 1.5456)  threshold 0.0000  (318s)  *saved*
+  using existing simulation jivr_paths_63d_50000paths_seed43_a53e765e76.npz (wrds)
+  [wrds] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+  [wrds] selecting Delta no-trade threshold on a validation grid
+    threshold 0.0603  valid MSE 4.1752  (grid optimum 0.0603, valid 4.1752; 64 points)
+  [wrds] training Deep RL agent (RNNFNN, MSE)
+    epoch   1  train MSE 30.4376  valid 22.2904 (smooth 22.2927)  threshold 0.0000  (18s)  *saved*
+    epoch   2  train MSE 29.1204  valid 19.6939 (smooth 19.6951)  threshold 0.0000  (35s)  *saved*
+    epoch   3  train MSE 19.9502  valid 9.8320 (smooth 9.8320)  threshold 0.0000  (53s)  *saved*
+    epoch   4  train MSE 7.3432  valid 4.3716 (smooth 4.3716)  threshold 0.0000  (71s)  *saved*
+    epoch   5  train MSE 4.2466  valid 3.8567 (smooth 3.8568)  threshold 0.0000  (88s)  *saved*
+    epoch   6  train MSE 3.5116  valid 3.3735 (smooth 3.3735)  threshold 0.0000  (106s)  *saved*
+    epoch   7  train MSE 3.3537  valid 3.1280 (smooth 3.1279)  threshold 0.0000  (123s)  *saved*
+    epoch   8  train MSE 3.2226  valid 2.9202 (smooth 2.9201)  threshold 0.0000  (141s)  *saved*
+    epoch   9  train MSE 2.9925  valid 2.8925 (smooth 2.8924)  threshold 0.0000  (158s)  *saved*
+    epoch  10  train MSE 2.9167  valid 2.9215 (smooth 2.9215)  threshold 0.0000  (175s)
+    epoch  11  train MSE 2.8751  valid 3.4145 (smooth 3.4145)  threshold 0.0000  (193s)
+    epoch  12  train MSE 2.9124  valid 2.7480 (smooth 2.7480)  threshold 0.0000  (210s)  *saved*
+    epoch  13  train MSE 2.8492  valid 2.8741 (smooth 2.8739)  threshold 0.0000  (228s)
+    epoch  14  train MSE 2.7731  valid 2.9577 (smooth 2.9579)  threshold 0.0000  (246s)
+    epoch  15  train MSE 2.6933  valid 3.1442 (smooth 3.1442)  threshold 0.0000  (264s)
+    epoch  16  train MSE 2.8505  valid 3.1705 (smooth 3.1705)  threshold 0.0000  (281s)
+    epoch  17  train MSE 2.7422  valid 2.8196 (smooth 2.8196)  threshold 0.0000  (299s)
+    epoch  18  train MSE 2.6544  valid 3.0347 (smooth 3.0348)  threshold 0.0000  (317s)
+    epoch  19  train MSE 2.7860  valid 4.1112 (smooth 4.1112)  threshold 0.0000  (335s)
+    epoch  20  train MSE 2.9353  valid 3.1566 (smooth 3.1566)  threshold 0.0000  (354s)
+  using existing simulation jivr_paths_63d_50000paths_seed43_0e5e692c3b.npz (original)
+  [original] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  [original] Delta-gamma no-trade threshold fixed at 2.7 (validation grid as diagnostic)
+    threshold 2.7000  valid CVaR 2.0409  (grid optimum 3.3250, valid 1.9659; 77 points)
+  [original] training Deep RL agent (RNNFNN, CVaR)
+    epoch   1  train CVaR 11.8357  valid 7.8919 (smooth 7.8918)  threshold 0.0001  (20s)  *saved*
+    epoch   2  train CVaR 8.2805  valid 3.9275 (smooth 3.9274)  threshold 0.0013  (40s)  *saved*
+    epoch   3  train CVaR 3.8566  valid 2.3486 (smooth 2.3485)  threshold 0.0032  (60s)  *saved*
+    epoch   4  train CVaR 2.4479  valid 1.4874 (smooth 1.4859)  threshold 0.0167  (80s)  *saved*
+    epoch   5  train CVaR 1.7418  valid 1.4677 (smooth 1.4667)  threshold 0.0144  (100s)  *saved*
+    epoch   6  train CVaR 1.5986  valid 1.2279 (smooth 1.2253)  threshold 0.0152  (120s)  *saved*
+    epoch   7  train CVaR 1.5179  valid 1.1867 (smooth 1.1850)  threshold 0.0157  (141s)  *saved*
+    epoch   8  train CVaR 1.4803  valid 1.1632 (smooth 1.1631)  threshold 0.0140  (161s)  *saved*
+    epoch   9  train CVaR 1.4549  valid 1.1657 (smooth 1.1643)  threshold 0.0115  (181s)
+    epoch  10  train CVaR 1.4326  valid 1.1864 (smooth 1.1852)  threshold 0.0164  (201s)
+    epoch  11  train CVaR 1.4239  valid 1.1255 (smooth 1.1241)  threshold 0.0180  (221s)  *saved*
+    epoch  12  train CVaR 1.3882  valid 1.1531 (smooth 1.1518)  threshold 0.0202  (242s)
+    epoch  13  train CVaR 1.3713  valid 1.1261 (smooth 1.1251)  threshold 0.0188  (263s)
+    epoch  14  train CVaR 1.3909  valid 1.0927 (smooth 1.0929)  threshold 0.0196  (284s)  *saved*
+    epoch  15  train CVaR 1.4213  valid 1.2247 (smooth 1.2235)  threshold 0.0338  (303s)
+    epoch  16  train CVaR 8.9590  valid 8.6964 (smooth 8.6337)  threshold 0.0550  (324s)
+    epoch  17  train CVaR 10.5514  valid 10.4928 (smooth 10.4918)  threshold 0.0573  (344s)
+    epoch  18  train CVaR 15.2750  valid 9.6382 (smooth 9.6363)  threshold 0.0572  (364s)
+    epoch  19  train CVaR 10.4280  valid 2.9000 (smooth 2.9053)  threshold 0.0650  (384s)
+    epoch  20  train CVaR 6.2379  valid 2.9642 (smooth 2.9708)  threshold 0.0710  (405s)
+  using existing simulation jivr_paths_63d_50000paths_seed43_a53e765e76.npz (wrds)
+  [wrds] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  [wrds] Delta-gamma no-trade threshold fixed at 2.7 (validation grid as diagnostic)
+    threshold 2.7000  valid CVaR 2.4286  (grid optimum 2.7000, valid 2.4286; 77 points)
+  [wrds] training Deep RL agent (RNNFNN, CVaR)
+    epoch   1  train CVaR 11.9177  valid 9.8997 (smooth 9.8995)  threshold 0.0004  (21s)  *saved*
+    epoch   2  train CVaR 8.3565  valid 4.1691 (smooth 4.1692)  threshold 0.0014  (42s)  *saved*
+    epoch   3  train CVaR 3.6932  valid 2.7142 (smooth 2.7140)  threshold 0.0030  (63s)  *saved*
+    epoch   4  train CVaR 2.3253  valid 1.7388 (smooth 1.7389)  threshold 0.0097  (83s)  *saved*
+    epoch   5  train CVaR 1.7969  valid 1.5111 (smooth 1.5087)  threshold 0.0223  (104s)  *saved*
+    epoch   6  train CVaR 1.7014  valid 1.4236 (smooth 1.4232)  threshold 0.0171  (125s)  *saved*
+    epoch   7  train CVaR 1.6113  valid 1.4361 (smooth 1.4344)  threshold 0.0233  (145s)
+    epoch   8  train CVaR 1.5569  valid 1.3895 (smooth 1.3872)  threshold 0.0203  (166s)  *saved*
+    epoch   9  train CVaR 1.5838  valid 1.3960 (smooth 1.3945)  threshold 0.0190  (186s)
+    epoch  10  train CVaR 1.5818  valid 1.3421 (smooth 1.3379)  threshold 0.0191  (207s)  *saved*
+    epoch  11  train CVaR 1.5087  valid 1.3588 (smooth 1.3589)  threshold 0.0185  (230s)
+    epoch  12  train CVaR 1.5165  valid 1.3748 (smooth 1.3746)  threshold 0.0195  (251s)
+    epoch  13  train CVaR 1.4850  valid 1.3413 (smooth 1.3399)  threshold 0.0189  (272s)  *saved*
+    epoch  14  train CVaR 1.4863  valid 1.3133 (smooth 1.3132)  threshold 0.0178  (294s)  *saved*
+    epoch  15  train CVaR 1.4581  valid 1.2852 (smooth 1.2853)  threshold 0.0185  (315s)  *saved*
+    epoch  16  train CVaR 1.4812  valid 1.2914 (smooth 1.2921)  threshold 0.0185  (337s)
+    epoch  17  train CVaR 1.4442  valid 1.3303 (smooth 1.3300)  threshold 0.0204  (358s)
+    epoch  18  train CVaR 1.4422  valid 1.2768 (smooth 1.2753)  threshold 0.0203  (379s)  *saved*
+    epoch  19  train CVaR 1.4458  valid 1.2712 (smooth 1.2717)  threshold 0.0220  (399s)  *saved*
+    epoch  20  train CVaR 1.4510  valid 1.3935 (smooth 1.3911)  threshold 0.0204  (420s)
+
+Done in 26.8 min - see C:\Users\Lorenzo\Desktop\AQM PROJECT\deep_hedging_replication\data\results\comparison\summary.md
+  using existing simulation jivr_paths_63d_50000paths_seed43_a53e765e76.npz (wrds)
+  [wrds] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+  [wrds] training Deep RL agent (no IV) (RNNFNN, MSE)
+    epoch   1  train MSE 30.6008  valid 22.5199 (smooth 22.5212)  threshold 0.0000  (18s)  *saved*
+    epoch   2  train MSE 29.7771  valid 21.1840 (smooth 21.1845)  threshold 0.0000  (35s)  *saved*
+    epoch   3  train MSE 24.2749  valid 12.5531 (smooth 12.5530)  threshold 0.0001  (53s)  *saved*
+    epoch   4  train MSE 8.9166  valid 4.0389 (smooth 4.0394)  threshold 0.0032  (70s)  *saved*
+    epoch   5  train MSE 3.9423  valid 3.3399 (smooth 3.3397)  threshold 0.0019  (88s)  *saved*
+    epoch   6  train MSE 3.3744  valid 3.0353 (smooth 3.0354)  threshold 0.0003  (105s)  *saved*
+    epoch   7  train MSE 3.0798  valid 2.8132 (smooth 2.8133)  threshold 0.0000  (123s)  *saved*
+    epoch   8  train MSE 2.9788  valid 2.7605 (smooth 2.7606)  threshold 0.0000  (141s)  *saved*
+    epoch   9  train MSE 3.2410  valid 2.8307 (smooth 2.8306)  threshold 0.0000  (159s)
+    epoch  10  train MSE 3.2034  valid 2.8060 (smooth 2.8061)  threshold 0.0000  (178s)
+    epoch  11  train MSE 9.7056  valid 5.9274 (smooth 5.9277)  threshold 0.0017  (196s)
+    epoch  12  train MSE 4.9569  valid 3.5289 (smooth 3.5284)  threshold 0.0003  (214s)
+    epoch  13  train MSE 3.1604  valid 2.9585 (smooth 2.9583)  threshold 0.0015  (232s)
+    epoch  14  train MSE 2.9902  valid 2.6578 (smooth 2.6578)  threshold 0.0031  (249s)  *saved*
+    epoch  15  train MSE 2.7988  valid 2.5707 (smooth 2.5707)  threshold 0.0025  (267s)  *saved*
+    epoch  16  train MSE 2.7593  valid 2.5901 (smooth 2.5904)  threshold 0.0029  (285s)
+    epoch  17  train MSE 2.7451  valid 2.5044 (smooth 2.5044)  threshold 0.0029  (302s)  *saved*
+    epoch  18  train MSE 2.6880  valid 2.4996 (smooth 2.4995)  threshold 0.0041  (320s)  *saved*
+    epoch  19  train MSE 2.6881  valid 2.5068 (smooth 2.5065)  threshold 0.0027  (338s)
+    epoch  20  train MSE 2.6545  valid 2.4824 (smooth 2.4824)  threshold 0.0007  (355s)  *saved*
+  data_version                            problem               strategy  Avg P&L  Std P&L  CVaR95     MSE    SMSE  Avg cost  Rebalancing underlying %  Tracking-error breach %
+0         wrds  HO_C63ATM1_P63ATM1__HI_underlying          Delta (daily)   0.3404   1.7431  4.5242  3.1542  1.6897    0.2292                   99.9998                   1.3733
+1         wrds  HO_C63ATM1_P63ATM1__HI_underlying         Delta no-trade   0.3782   1.7460  4.4834  3.1916  1.6470    0.1946                   45.2544                   1.3733
+2         wrds  HO_C63ATM1_P63ATM1__HI_underlying          Deep RL agent   0.2262   1.5179  3.4923  2.3553  1.2047    0.2505                   99.9998                   1.3067
+3         wrds  HO_C63ATM1_P63ATM1__HI_underlying  Deep RL agent (no IV)   0.2328   1.4873  3.5090  2.2663  1.1949    0.2534                   98.9867                   1.3333
+  data_version                            problem criterion               strategy   value  CI low  CI high             vs  vs value  diff CI low  diff CI high  test paths
+0         wrds  HO_C63ATM1_P63ATM1__HI_underlying       MSE  Deep RL agent (no IV)  2.2663  1.9420   2.7531  Deep RL agent    2.3553      -0.2762        0.1500        7500
+1         wrds  HO_C63ATM1_P63ATM1__HI_underlying       MSE  Deep RL agent (no IV)  2.2663  1.9420   2.7531  Delta (daily)    3.1542      -1.2667       -0.4050        7500
+2         wrds  HO_C63ATM1_P63ATM1__HI_underlying       MSE          Deep RL agent  2.3553  2.0604   2.7284  Delta (daily)    3.1542      -1.1439       -0.4272        7500
+  using existing simulation jivr_paths_63d_50000paths_seed43_a53e765e76.npz (wrds)
+  [wrds] HO_C63ATM1_P63ATM1__HI_C84ATM: train 35,000 / valid 7,500 / test 7,500 paths
+  [wrds] training Deep RL agent (no IV) (RNNFNN, CVaR)
+    epoch   1  train CVaR 12.0421  valid 9.9524 (smooth 9.9521)  threshold 0.0002  (20s)  *saved*
+    epoch   2  train CVaR 8.7127  valid 5.8510 (smooth 5.8510)  threshold 0.0005  (42s)  *saved*
+    epoch   3  train CVaR 4.7903  valid 3.6580 (smooth 3.6578)  threshold 0.0067  (62s)  *saved*
+    epoch   4  train CVaR 2.9225  valid 2.0339 (smooth 2.0350)  threshold 0.0149  (83s)  *saved*
+    epoch   5  train CVaR 1.9131  valid 1.5884 (smooth 1.5884)  threshold 0.0167  (103s)  *saved*
+    epoch   6  train CVaR 1.7332  valid 1.5168 (smooth 1.5171)  threshold 0.0239  (124s)  *saved*
+    epoch   7  train CVaR 1.6647  valid 1.5798 (smooth 1.5796)  threshold 0.0229  (144s)
+    epoch   8  train CVaR 1.8423  valid 1.8082 (smooth 1.8087)  threshold 0.0201  (165s)
+    epoch   9  train CVaR 1.7163  valid 1.5023 (smooth 1.5014)  threshold 0.0193  (186s)  *saved*
+    epoch  10  train CVaR 1.5932  valid 1.5164 (smooth 1.5153)  threshold 0.0193  (206s)
+    epoch  11  train CVaR 1.5750  valid 1.4444 (smooth 1.4441)  threshold 0.0194  (227s)  *saved*
+    epoch  12  train CVaR 1.5650  valid 1.4419 (smooth 1.4414)  threshold 0.0193  (248s)  *saved*
+    epoch  13  train CVaR 1.5570  valid 1.3923 (smooth 1.3908)  threshold 0.0195  (268s)  *saved*
+    epoch  14  train CVaR 1.5607  valid 1.3887 (smooth 1.3913)  threshold 0.0199  (289s)  *saved*
+    epoch  15  train CVaR 1.5217  valid 1.3586 (smooth 1.3578)  threshold 0.0219  (309s)  *saved*
+    epoch  16  train CVaR 1.5287  valid 1.3518 (smooth 1.3527)  threshold 0.0199  (330s)  *saved*
+    epoch  17  train CVaR 1.5062  valid 1.3519 (smooth 1.3518)  threshold 0.0182  (351s)
+    epoch  18  train CVaR 1.5160  valid 1.3326 (smooth 1.3318)  threshold 0.0175  (372s)  *saved*
+    epoch  19  train CVaR 1.5311  valid 1.3267 (smooth 1.3260)  threshold 0.0179  (394s)  *saved*
+    epoch  20  train CVaR 1.5063  valid 1.4363 (smooth 1.4360)  threshold 0.0179  (415s)
+  data_version                        problem               strategy  Avg P&L  Std P&L  CVaR95     MSE    SMSE  Avg cost  Rebalancing underlying %  Rebalancing option %  Tracking-error breach %
+0         wrds  HO_C63ATM1_P63ATM1__HI_C84ATM    Delta-gamma (daily)  -1.2272   1.2027  3.7086  2.9525  2.5432    1.1367                   99.9998               99.0568                   0.0133
+1         wrds  HO_C63ATM1_P63ATM1__HI_C84ATM   Delta-gamma no-trade  -0.7092   1.2026  2.2754  1.9491  1.2522    0.6651                    1.7318                1.7318                   0.0000
+2         wrds  HO_C63ATM1_P63ATM1__HI_C84ATM          Deep RL agent  -0.2080   0.9929  1.3765  1.0292  0.4496    0.4292                   56.6572               56.6454                   0.1867
+3         wrds  HO_C63ATM1_P63ATM1__HI_C84ATM  Deep RL agent (no IV)  -0.2366   0.8571  1.3994  0.7906  0.3990    0.4339                   61.3989               61.3901                   0.0667
+  data_version                        problem criterion               strategy   value  CI low  CI high                    vs  vs value  diff CI low  diff CI high  test paths
+0         wrds  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95  Deep RL agent (no IV)  1.3994  1.3251   1.4858         Deep RL agent    1.3765      -0.0243        0.0634        7500
+1         wrds  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95  Deep RL agent (no IV)  1.3994  1.3251   1.4858  Delta-gamma no-trade    2.2754      -0.9690       -0.7688        7500
+2         wrds  HO_C63ATM1_P63ATM1__HI_C84ATM    CVaR95          Deep RL agent  1.3765  1.2921   1.4822  Delta-gamma no-trade    2.2754      -1.0045       -0.7709        7500

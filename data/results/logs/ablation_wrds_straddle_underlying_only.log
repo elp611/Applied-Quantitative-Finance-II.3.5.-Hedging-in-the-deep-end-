@@ -1,0 +1,32 @@
+  using existing simulation jivr_paths_63d_50000paths_seed43.npz (wrds)
+  [wrds] HO_C63ATM1_P63ATM1__HI_underlying: train 35,000 / valid 7,500 / test 7,500 paths
+  [wrds] training Deep RL agent (no IV) (RNNFNN, MSE)
+    epoch   1  train MSE 30.4093  valid 22.0969  threshold 0.0000  (30s)  *saved*
+    epoch   2  train MSE 28.6403  valid 19.5909  threshold 0.0000  (64s)  *saved*
+    epoch   3  train MSE 19.5756  valid 7.7774  threshold 0.0000  (97s)  *saved*
+    epoch   4  train MSE 5.4852  valid 3.0893  threshold 0.0000  (134s)  *saved*
+    epoch   5  train MSE 4.1815  valid 4.1231  threshold 0.0000  (165s)
+    epoch   6  train MSE 3.9895  valid 2.6905  threshold 0.0000  (195s)  *saved*
+    epoch   7  train MSE 3.1849  valid 2.6659  threshold 0.0000  (226s)  *saved*
+    epoch   8  train MSE 3.1170  valid 2.6542  threshold 0.0000  (256s)  *saved*
+    epoch   9  train MSE 3.0759  valid 2.7716  threshold 0.0000  (287s)
+    epoch  10  train MSE 2.9748  valid 2.5822  threshold 0.0000  (317s)  *saved*
+    epoch  11  train MSE 11.4683  valid 20.0451  threshold 0.0000  (348s)
+    epoch  12  train MSE 9.8314  valid 4.8421  threshold 0.0000  (378s)
+    epoch  13  train MSE 4.5740  valid 3.7537  threshold 0.0003  (408s)
+    epoch  14  train MSE 3.8111  valid 3.4920  threshold 0.0006  (438s)
+    epoch  15  train MSE 3.4467  valid 3.0907  threshold 0.0004  (469s)
+    epoch  16  train MSE 3.1404  valid 2.8901  threshold 0.0000  (498s)
+    epoch  17  train MSE 3.0045  valid 2.8529  threshold 0.0000  (528s)
+    epoch  18  train MSE 2.9540  valid 2.8428  threshold 0.0000  (560s)
+    epoch  19  train MSE 2.9601  valid 2.8202  threshold 0.0000  (589s)
+    epoch  20  train MSE 3.1871  valid 2.7823  threshold 0.0000  (618s)
+  data_version                            problem               strategy  Avg P&L  Std P&L  CVaR95     MSE    SMSE  Avg cost  Rebalancing underlying %  Tracking-error breach %
+0         wrds  HO_C63ATM1_P63ATM1__HI_underlying          Delta (daily)   0.3404   1.7431  4.5242  3.1542  1.6897    0.2292                   99.9998                   1.3733
+1         wrds  HO_C63ATM1_P63ATM1__HI_underlying         Delta no-trade   0.3451   1.7436  4.5193  3.1591  1.6849    0.2251                   78.2643                   1.3600
+2         wrds  HO_C63ATM1_P63ATM1__HI_underlying          Deep RL agent   0.2193   1.4311  3.3749  2.0960  1.0372    0.2507                   99.9998                   1.2667
+3         wrds  HO_C63ATM1_P63ATM1__HI_underlying  Deep RL agent (no IV)   0.3614   1.6145  3.5456  2.7373  1.4853    0.2229                  100.0000                   1.5867
+  data_version                            problem criterion               strategy   value  CI low  CI high             vs  vs value  diff CI low  diff CI high  test paths
+0         wrds  HO_C63ATM1_P63ATM1__HI_underlying       MSE  Deep RL agent (no IV)  2.7373  2.1439   3.5839  Deep RL agent    2.0960       0.1993        1.3062        7500
+1         wrds  HO_C63ATM1_P63ATM1__HI_underlying       MSE  Deep RL agent (no IV)  2.7373  2.1439   3.5839  Delta (daily)    3.1542      -1.0152        0.4337        7500
+2         wrds  HO_C63ATM1_P63ATM1__HI_underlying       MSE          Deep RL agent  2.0960  1.8964   2.3427  Delta (daily)    3.1542      -1.3628       -0.7888        7500

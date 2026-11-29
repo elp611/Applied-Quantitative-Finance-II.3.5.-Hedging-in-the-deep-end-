@@ -1,0 +1,70 @@
+hedging intervals
+                              problem data_version              strategy criterion   value  CI low  CI high                    vs  diff CI low  diff CI high  test paths
+0   HO_C63ATM1_P63ATM1__HI_underlying     original         Delta (daily)       MSE  3.6715  3.3258   4.0738        Delta no-trade      -0.0002        0.0004        7500
+1   HO_C63ATM1_P63ATM1__HI_underlying     original        Delta no-trade       MSE  3.6714  3.3255   4.0736                                NaN           NaN        7500
+2   HO_C63ATM1_P63ATM1__HI_underlying     original         Deep RL agent       MSE  2.3250  2.0691   2.6587        Delta no-trade      -1.7278       -0.9901        7500
+3   HO_C63ATM1_P63ATM1__HI_underlying         wrds         Delta (daily)       MSE  3.1542  2.9160   3.4449                                NaN           NaN        7500
+4   HO_C63ATM1_P63ATM1__HI_underlying         wrds        Delta no-trade       MSE  3.1916  2.9579   3.4641         Delta (daily)       0.0098        0.0624        7500
+5   HO_C63ATM1_P63ATM1__HI_underlying         wrds         Deep RL agent       MSE  2.3553  2.0604   2.7284         Delta (daily)      -1.1439       -0.4272        7500
+6       HO_C63ATM1_P63ATM1__HI_C84ATM     original   Delta-gamma (daily)    CVaR95  3.3550  3.2328   3.4863  Delta-gamma no-trade       0.9603        1.1814        7500
+7       HO_C63ATM1_P63ATM1__HI_C84ATM     original  Delta-gamma no-trade    CVaR95  2.2876  2.2290   2.3468                                NaN           NaN        7500
+8       HO_C63ATM1_P63ATM1__HI_C84ATM     original         Deep RL agent    CVaR95  1.1670  1.1143   1.2231  Delta-gamma no-trade      -1.1999       -1.0415        7500
+9       HO_C63ATM1_P63ATM1__HI_C84ATM         wrds   Delta-gamma (daily)    CVaR95  3.7086  3.5892   3.8254  Delta-gamma no-trade       1.3419        1.5252        7500
+10      HO_C63ATM1_P63ATM1__HI_C84ATM         wrds  Delta-gamma no-trade    CVaR95  2.2754  2.2178   2.3339                                NaN           NaN        7500
+11      HO_C63ATM1_P63ATM1__HI_C84ATM         wrds         Deep RL agent    CVaR95  1.3765  1.2921   1.4822  Delta-gamma no-trade      -1.0045       -0.7709        7500
+simulations
+  data_version  1m ATM IV floored (% path-days)  straddle-strike IV floored (% path-days)  paths with any floored straddle IV (%)
+0     original                           0.0004                                    0.4686                                   5.994
+1         wrds                           0.0010                                    0.6662                                   7.526
+scores
+                                        return log score 1996-2020  return log score 2021-2025  joint log score 1996-2020  joint log score 2021-2025
+original parameters                                         3.2851                      3.2709                    22.4481                    24.7352
+WRDS parameters                                             3.2857                      3.2791                    22.9218                    25.2840
+original parameters on original series                      3.2859                         NaN                    24.5351                        NaN
+residuals
+   series  KS stat (PIT)  KS p-value  Ljung-Box(10) eps^2 p-value  corr(eps_t, eps_t-1)
+0  beta_1         0.0110      0.3257                       0.6416               -0.0042
+1  beta_2         0.0107      0.3585                       0.6502               -0.0181
+2  beta_3         0.0088      0.6123                       0.0000               -0.2079
+3  beta_4         0.0075      0.7910                       0.0001               -0.1411
+4  beta_5         0.0101      0.4322                       0.0078               -0.0979
+5   SP500         0.0101      0.4241                       0.0074               -0.0138
+roughness
+                     sd of daily change beta_1  sd of daily change beta_2  sd of daily change beta_3  sd of daily change beta_4  sd of daily change beta_5
+original, 1996-2020                    0.00395                    0.02480                    0.00329                    0.00306                    0.00325
+WRDS, 1996-2020                        0.00369                    0.02739                    0.00900                    0.00651                    0.00586
+WRDS, 2021-2025                        0.00220                    0.02383                    0.00417                    0.00331                    0.00420
+surface fit
+  surface fit quotes_1996
+  surface fit quotes_1997
+  surface fit quotes_1998
+  surface fit quotes_1999
+  surface fit quotes_2000
+  surface fit quotes_2001
+  surface fit quotes_2002
+  surface fit quotes_2003
+  surface fit quotes_2004
+  surface fit quotes_2005
+  surface fit quotes_2006
+  surface fit quotes_2007
+  surface fit quotes_2008
+  surface fit quotes_2009
+  surface fit quotes_2010
+  surface fit quotes_2011
+  surface fit quotes_2012
+  surface fit quotes_2013
+  surface fit quotes_2014
+  surface fit quotes_2015
+  surface fit quotes_2016
+  surface fit quotes_2017
+  surface fit quotes_2018
+  surface fit quotes_2019
+  surface fit quotes_2020
+  surface fit quotes_2021
+  surface fit quotes_2022
+  surface fit quotes_2023
+  surface fit quotes_2024
+  surface fit quotes_2025
+                                   original betas, 1996-2020  WRDS betas, 1996-2020  WRDS betas, 2021-2025
+daily IV-RMSE (all quotes)                           0.00966                0.00864                0.01168
+daily IV-RMSE (|M|<=0.2, tau<=3m)                    0.01008                0.00770                0.00998

@@ -1,0 +1,3 @@
+# SMI data (300 MB parquet; over GitHub's 100 MB limit and licensed WRDS data) - keep out of git
+*
+!.gitignore
