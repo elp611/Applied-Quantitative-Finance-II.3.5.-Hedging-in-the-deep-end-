@@ -12,7 +12,7 @@ data/raw/smi/*
 !data/processed/.gitignore
 !data/interim/.gitignore
 !data/raw/smi/.gitignore
-data/raw/smi_rates
+
 data/raw/smi_rates/chf_rate_futures_daily.csv
 # Editors and OS
 .vscode/
