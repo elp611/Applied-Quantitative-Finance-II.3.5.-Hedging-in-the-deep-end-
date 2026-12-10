@@ -12,7 +12,7 @@ data/raw/smi/*
 !data/processed/.gitignore
 !data/interim/.gitignore
 !data/raw/smi/.gitignore
-
+data/raw/smi_rates
 # Editors and OS
 .vscode/
 .idea/
